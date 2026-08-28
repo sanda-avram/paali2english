@@ -83,6 +83,8 @@ function renderText(text) {
 
             referenceLink.textContent = text.reference;
 
+            if(text.paragraph) {referenceLink.textContent += ', §' + text.paragraph;}
+
             referenceLink.target = "_blank";
 
             referenceLink.rel = "noopener noreferrer";
