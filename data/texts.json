@@ -1,0 +1,42 @@
+{
+    "texts": [
+        {
+            "id": "dhammacakkappavattana-ariya-sacca",
+            "type": "sutta",
+            "scope": "fragment",
+            "paragraph": "83",
+            "reference": "D II 83",
+            "title": "Dhammacakkappavattana Sutta",
+            "subtitle": "The Four Noble Truths",
+            "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
+            "source": {
+                "name": "Digital Pāḷi Reader",
+                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=d.0.2.0.0.0.0.a&para=83"
+            },
+            "translation": {
+                "language": "English",
+                "translator": "Sanda-Maria Avram",
+                "date": "2026-08-27",
+                "revision": "1.1"
+            }
+        },
+        {
+            "id": "tisaranagamana",
+            "type": "chanting",
+            "scope": "full",
+            "title": "Tisaraṇa",
+            "subtitle": "The Three Refuges",
+            "file": "texts/chanting/tisaranagamana.txt",
+            "source": {
+                "name": "",
+                "url": ""
+            },
+            "translation": {
+                "language": "English",
+                "translator": "Sanda-Maria Avram",
+                "date": "2026-08-27",
+                "revision": "1.0"
+            }
+        }
+    ]
+}
