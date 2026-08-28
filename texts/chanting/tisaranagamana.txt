@@ -1,0 +1,50 @@
+Buddhaṃ = the Buddha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+3 1 2
+
+Dhammaṃ = the Dhamma
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+3 1 2
+
+Saṅghaṃ = the Sangha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+3 1 2
+
+Dutiyampi = A second time,
+buddhaṃ = the Buddha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
+
+Dutiyampi = A second time,
+dhammaṃ = the Dhamma
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
+
+Dutiyampi = A second time,
+saṅghaṃ = the Sangha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
+
+Tatiyampi = A third time,
+buddhaṃ = the Buddha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
+
+Tatiyampi = A third time,
+dhammaṃ = the Dhamma
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
+
+Tatiyampi = A third time,
+saṅghaṃ = the Sangha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+1 4 2 3
