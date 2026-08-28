@@ -23,9 +23,7 @@
         {
             "id": "tisaranagamana",
             "type": "chanting",
-            "scope": "fragment",
-            "paragraph": "1",
-            "reference": "Vin 4, 1. mahākhandhako, 25. aññatitthiyapubbakathā",
+            "scope": "full",
             "title": "Tisaraṇa",
             "subtitle": "The Three Refuges",
             "file": "texts/chanting/tisaranagamana.txt",
@@ -39,6 +37,44 @@
                 "date": "2026-08-27",
                 "revision": "1.0"
             }
+        },
+        {
+            "id": "buddhassa-bhagavato-ovada",
+            "type": "chanting",
+            "scope": "full",
+            "title": "Buddhassa Bhagavato Ovāda",
+            "subtitle": "The Buddha's Admonition",
+            "file": "texts/chanting/buddhassa-bhagavato-ovada.txt",
+            "source": {
+                "name": "Digital Pāḷi Reader",
+                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=d.0.2.0.0.0.0.a&para=83"
+            },
+            "translation": {
+                "language": "English",
+                "translator": "Sanda-Maria Avram",
+                "date": "2026-08-28",
+                "revision": "1.0"
+            }
+    },
+    {
+        "id": "pacchimabuddhovadapatha",
+        "type": "chanting",
+        "scope": "fragment",
+        "paragraph": "11",
+        "reference": "DN 16.21",
+        "title": "Pacchimabuddhovādapāṭha",
+        "subtitle": "The Buddha's Final Exhortation",
+        "file": "texts/chanting/pacchimabuddhovadapatha.txt",
+        "source": {
+            "name": "Digital Pāḷi Reader",
+            "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=d.1.0.0.2.0.20.m&para=11"
+        },
+        "translation": {
+            "language": "English",
+            "translator": "Sanda-Maria Avram",
+            "date": "2026-08-28",
+            "revision": "1.0"
         }
+}
     ]
 }
