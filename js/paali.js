@@ -59,9 +59,61 @@ function renderText(text) {
 
     title.textContent = text.title;
 
+    /*
+
+     * Add the reference in parentheses.
+
+     */
+
+    if (text.reference) {
+
+        title.appendChild(
+
+            document.createTextNode(" (")
+
+        );
+
+        if (text.source && text.source.url) {
+
+            const referenceLink =
+
+                document.createElement("a");
+
+            referenceLink.href = text.source.url;
+
+            referenceLink.textContent = text.reference;
+
+            referenceLink.target = "_blank";
+
+            referenceLink.rel = "noopener noreferrer";
+
+            referenceLink.className = "source-link";
+
+            title.appendChild(referenceLink);
+
+        } else {
+
+            title.appendChild(
+
+                document.createTextNode(text.reference)
+
+            );
+
+        }
+
+        title.appendChild(
+
+            document.createTextNode(")")
+
+        );
+
+    }
+
     header.appendChild(title);
 
-
+    /*
+     * Subtitle.
+     */
     if (text.subtitle) {
 
         const subtitle =
@@ -74,7 +126,9 @@ function renderText(text) {
         header.appendChild(subtitle);
     }
 
-
+    /*
+     * Load the text file.
+     */
     fetch(text.file)
         .then(response => {
 

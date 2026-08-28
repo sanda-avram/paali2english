@@ -4,14 +4,14 @@
             "id": "dhammacakkappavattana-ariya-sacca",
             "type": "sutta",
             "scope": "fragment",
-            "paragraph": "83",
-            "reference": "D II 83",
+            "paragraph": "3",
+            "reference": "SN 56.11",
             "title": "Dhammacakkappavattana Sutta",
             "subtitle": "The Four Noble Truths",
             "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
-                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=d.0.2.0.0.0.0.a&para=83"
+                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=s.4.0.0.11.1.0.m&para=3"
             },
             "translation": {
                 "language": "English",
