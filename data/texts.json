@@ -23,13 +23,15 @@
         {
             "id": "tisaranagamana",
             "type": "chanting",
-            "scope": "full",
+            "scope": "fragment",
+            "paragraph": "1",
+            "reference": "Vin 4, 1. mahākhandhako, 25. aññatitthiyapubbakathā",
             "title": "Tisaraṇa",
             "subtitle": "The Three Refuges",
             "file": "texts/chanting/tisaranagamana.txt",
             "source": {
-                "name": "",
-                "url": ""
+                "name": "Digital Pāḷi Reader",
+                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=v.3.0.0.0.0.25.m&para=1"
             },
             "translation": {
                 "language": "English",
