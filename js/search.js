@@ -295,7 +295,7 @@ function createTextEntry(text) {
         translation.className = "translation-information";
 
         let informationText = " Translation to · " +
-            text.translation.language || "";
+            text.translation.language + " · " || "";
 
         // if (text.translation.translator) {
 
