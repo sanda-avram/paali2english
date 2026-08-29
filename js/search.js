@@ -294,20 +294,20 @@ function createTextEntry(text) {
 
         translation.className = "translation-information";
 
-        let informationText =
+        let informationText = " Translation to · " +
             text.translation.language || "";
 
-        if (text.translation.translator) {
+        // if (text.translation.translator) {
 
-            informationText +=
-                " · " + text.translation.translator;
-        }
+        //     informationText +=
+        //         " · " + text.translation.translator;
+        // }
 
-        if (text.translation.date) {
+        // if (text.translation.date) {
 
-            informationText +=
-                " · " + text.translation.date + " · ";
-        }
+        //     informationText +=
+        //         " · " + text.translation.date + " · ";
+        // }
 
         translation.textContent = informationText;
 
