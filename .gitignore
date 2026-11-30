@@ -1,0 +1,9 @@
+# macOS folder settings
+.DS_Store
+
+# Personal editor settings
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
