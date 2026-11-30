@@ -206,24 +206,4 @@ Use a new revision number when an existing translation is substantially correcte
 
 ## Text file format
 
-The corresponding `.txt` file contains the Pāḷi–English alignment data.
-
-Each line containing `=` associates a Pāḷi term or term fragment with its English translation:
-
-```text
-Idaṃ = this,
-kho = indeed
-pana, = And
-bhikkhave, = monks,
-dukkha- = Suffering
--nirodhaṃ = the Cessation
-ariya- = The Noble
--saccaṃ = Truth
-3 2 1 4 is 7 8 of 6 of 5
-```
-
-A hyphen at the beginning or end of a Pāḷi term indicates that it forms part of a larger word with an adjacent entry.
-
-The final non-`=` line in an instance is the English ordering vector.
-
-The detailed alignment rules are documented separately and may evolve as additional texts are added.
+The `.txt` format (the `Pāḷi = English` lines, the number line, hyphens, headings, and notes) is explained step by step, with pictures, in [CONTRIBUTING.md](../CONTRIBUTING.md#2-the-text-format-step-by-step).

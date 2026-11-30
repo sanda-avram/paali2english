@@ -1,21 +1,59 @@
 # Pāḷi2English
 
-An interactive Pāḷi–English alignment and reading tool with a corpus of annotated texts.
+Read, chant, and understand Pāḷi at the same time.
 
-## Pāḷi Chanting & Sutta Translations
+Pāḷi2English shows Theravāda Buddhist texts (suttas and chanting texts) in Pāḷi, with an English translation directly underneath. The two are linked word by word: **hover over a Pāḷi word and its English translation lights up**, and the other way round.
 
-Interactive Pāḷi–English texts with word-level correspondence.
+![Example: the opening of the Anattalakkhaṇa Sutta. Hovering “Bhagavā” highlights “the Blessed One”.](docs/images/example-output.png)
 
-This project focuses on texts from the **Theravāda Buddhist tradition** and is intended to be useful to anyone who wants to **chant, read, and understand Pāḷi at the same time**.
+The English keeps its natural word order, which is often different from the Pāḷi. The highlighting shows you which words belong together.
 
-The Pāḷi and English text are aligned so that hovering over a Pāḷi term highlights its corresponding English translation, and vice versa.
+## Texts currently available
 
-## Licensing
+| Text | Reference | Type |
+|---|---|---|
+| Anattalakkhaṇa Sutta: The Characteristic of Nonself | SN 22.59 | sutta |
+| Dhammacakkappavattana Sutta: The Four Noble Truths | SN 56.11 | sutta (fragment) |
+| Tisaraṇa: The Three Refuges | | chanting |
+| Buddhassa Bhagavato Ovāda: The Buddha's Admonition | | chanting |
+| Pacchimabuddhovādapāṭha: The Buddha's Final Exhortation | DN 16.21 | chanting (fragment) |
 
-The software is licensed under the **MIT License**.
+## How it works, in one picture
 
-## Contributions
+Each text is a plain `.txt` file. You write one `Pāḷi = English` pair per line, then one last line of numbers that gives the order of the English words:
 
-Contributions are welcome.
+![How a block of the text file becomes the aligned Pāḷi–English text](docs/images/format-basic.svg)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for information about contributing texts, translations, corrections, and improvements.
+That's all the website needs. You don't need to know any programming to add or correct a text.
+
+## Want to help?
+
+Contributions are very welcome: new texts, better translations, corrections to the Pāḷi or to the alignments.
+
+👉 **[CONTRIBUTING.md](CONTRIBUTING.md)** explains the text format step by step, with examples.
+
+If you don't use GitHub or git, you can also [open an issue](https://github.com/sanda-avram/paali2english/issues) and paste your text or correction there.
+
+## Running it on your computer
+
+The site is plain HTML and JavaScript with no build step, but it has to be served by a web server. It won't load if you just double-click `index.html`. From the project folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>.
+
+## Project layout
+
+```text
+index.html, text.html   the website (list of texts / one text)
+js/, css/               website code and styling
+data/texts.json         list of texts and their details (title, source, translator…)
+texts/chanting/         chanting texts (.txt)
+texts/sutta/            sutta texts (.txt)
+```
+
+## License
+
+The software is licensed under the [MIT License](LICENSE).
