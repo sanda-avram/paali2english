@@ -1,13 +1,13 @@
 {
     "texts": [
         {
-            "id": "Anattalakkhaṇa",
+            "id": "anattalakkhana",
             "type": "sutta",
             "scope": "full",
             "reference": "SN 22.59",
             "title": "Anattalakkhaṇa Sutta",
             "subtitle": "The Characteristic of Nonself",
-            "file": "texts/sutta/Anattalakkhaṇa.txt",
+            "file": "texts/sutta/anattalakkhana.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
                 "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=s.2.0.0.0.5.6.m"
