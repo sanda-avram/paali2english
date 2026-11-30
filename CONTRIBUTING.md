@@ -126,6 +126,36 @@ Write the section number as `1.` (with a dot) and not as a bare `1`. A bare numb
 asesa- = complete ; literally: without remainder
 ```
 
+### Step 6 (optional): Add a second translation
+
+A text can have more than one translation, for example English **and** Romanian. On each line, add another `=` and the second translation. Below the English number line, add a second number line for the second language:
+
+```text
+Evaṃ = Thus = Așa
+me = have I = am
+sutaṃ, = heard. = auzit.
+ekaṃ samayaṃ = At one time = Odată,
+Bhagavā = the Blessed One = Cel Binecuvântat
+Bārāṇasiyaṃ = at Bārāṇasī = la Bārāṇasī,
+viharati = was dwelling = se afla
+Isipatane = at Isipatana. = de la Isipatana.
+Migadāye. = in the Deer Park = în Parcul Cerbilor
+1 2 3 4 5 7 6 9 8
+1 2 3 4 5 7 6 9 8
+```
+
+- **Columns:** the text after the 1st `=` is the 1st translation, the text after the 2nd `=` is the 2nd translation, and so on.
+- **Number lines:** the 1st number line gives the order of the 1st translation, the 2nd number line the order of the 2nd translation. The numbers still count the `=` lines (here 1 to 9), and each language can have its own order.
+- **Headings:** write one heading line per language:
+  ```text
+  [ 1. Rūpa - Form ]
+  [ 1. Rūpa - Formă ]
+  ```
+- **Work in progress is fine.** A block with only one number line shows only the first translation.
+- **In `data/texts.json`**, list the languages in the same order as the columns (see [section 6](#6-adding-a-new-text)).
+
+On the website, every translation appears under the Pāḷi. Hovering highlights the word in all of them. Readers can untick a language at the top of the page to hide it, or untick all of them to read only the Pāḷi.
+
 ---
 
 ## 3. Cheat sheet
@@ -139,6 +169,8 @@ asesa- = complete ; literally: without remainder
 | a word in the number line, e.g. `is` | An English word added with no Pāḷi partner |
 | `English ; note` | The note after `;` is not shown |
 | `[ 1. Heading ]` alone in a block | A heading |
+| `Pāḷi = English = Română` | A second translation in the same line |
+| a second line of numbers | The word order of the second translation |
 
 ---
 
@@ -152,6 +184,9 @@ asesa- = complete ; literally: without remainder
 | Error: *“no vector found”* | The block has no number line at the end. |
 | A whole sentence is **missing** | The empty line before it is missing. Everything after the number line in a block is ignored. |
 | A Pāḷi word is split by a space, or two words are stuck together | Check the hyphens (`word-` and `-word`). |
+| Error: *“entry 4 (…) has no Română translation”* | The second number line uses line 4, but line 4 has no second `=` part. |
+| A checkbox called *“Translation 2”* | The file has a second column or number line, but `data/texts.json` lists only one language. |
+| Part of a translation contains ` = ` | Don't use `=` inside a translation: it always starts a new column. |
 
 **Before sending, check your text on the website.** See [section 6](#6-adding-a-new-text), step 3.
 
@@ -194,14 +229,27 @@ This tells the website the text exists. Copy an existing entry and change the va
         "name": "Digital Pāḷi Reader",
         "url": "https://www.digitalpalireader.online/..."
     },
-    "translation": {
-        "language": "English",
-        "translator": "Your Name",
-        "date": "2026-11-30",
-        "revision": "1.0"
-    }
+    "translations": [
+        {
+            "language": "English",
+            "translator": "Your Name",
+            "date": "2026-11-30",
+            "revision": "1.0"
+        }
+    ]
 }
 ```
+
+For a text with two translations, add a second item to `translations`, in the same order as the `=` columns:
+
+```json
+    "translations": [
+        { "language": "English", "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" },
+        { "language": "Română",  "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" }
+    ]
+```
+
+The `language` value is the label readers see next to the checkbox.
 
 The most important fields:
 

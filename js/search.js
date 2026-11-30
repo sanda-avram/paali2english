@@ -79,10 +79,12 @@ function searchableText(text) {
 
         text.source?.name,
 
-        text.translation?.language,
-        text.translation?.translator,
-        text.translation?.date,
-        text.translation?.revision
+        ...textTranslations(text).flatMap(translation => [
+            translation.language,
+            translation.translator,
+            translation.date,
+            translation.revision
+        ])
 
     ]
         .filter(value => value !== undefined && value !== null)
@@ -288,14 +290,18 @@ function createTextEntry(text) {
      * Translation information.
      */
 
-    if (text.translation) {
+    const translations = textTranslations(text);
+
+    if (translations.length > 0) {
 
         const translation = document.createElement("small");
 
         translation.className = "translation-information";
 
         let informationText = " Translation to · " +
-            text.translation.language + " · " || "";
+            translations
+                .map(item => item.language)
+                .join(" · ") + " · ";
 
         // if (text.translation.translator) {
 
@@ -446,4 +452,22 @@ function escapeHTML(value) {
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#039;");
+}
+
+
+
+/*
+ * The translations of a text as a list.
+ *
+ * Accepts both "translations": [ ... ]
+ * and the older "translation": { ... }.
+ */
+
+function textTranslations(text) {
+
+    if (Array.isArray(text.translations)) {
+        return text.translations;
+    }
+
+    return text.translation ? [text.translation] : [];
 }

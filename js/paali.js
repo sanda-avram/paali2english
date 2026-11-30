@@ -148,7 +148,7 @@ function renderText(text) {
              * This is where our existing
              * Pāḷi text parser/rendering starts.
              */
-            processText(content);
+            processText(content, getTranslations(text));
         })
         .catch(error => {
 
@@ -159,7 +159,33 @@ function renderText(text) {
 }
 
 
-function processText(text) {
+/*
+ * The translations of a text, in the order of the
+ * "=" columns in the .txt file.
+ *
+ * Accepts both the current format
+ *
+ *     "translations": [ { "language": "English", ... }, ... ]
+ *
+ * and the older single-translation format
+ *
+ *     "translation": { "language": "English", ... }
+ */
+function getTranslations(text) {
+
+    if (Array.isArray(text.translations) && text.translations.length > 0) {
+        return text.translations;
+    }
+
+    if (text.translation) {
+        return [text.translation];
+    }
+
+    return [{ language: "English" }];
+}
+
+
+function processText(text, translations) {
 
     // Normalize line endings.
     const lines = text.replace(/\r/g, "").split("\n");
@@ -192,22 +218,60 @@ function processText(text) {
     }
 
 
+    /*
+     * How many languages does this text have?
+     *
+     * Normally this is the number of translations in
+     * texts.json, but if the file has more "=" columns
+     * or more vectors than that, show them anyway.
+     */
+    let languageCount = translations.length;
+
+    for (const instanceLines of instances) {
+
+        const columns = Math.max(
+            0,
+            ...instanceLines.map(line => line.split("=").length - 1)
+        );
+
+        const vectors = instanceLines.filter(
+            line => !line.includes("=")
+        ).length;
+
+        languageCount = Math.max(languageCount, columns, vectors);
+    }
+
+    const languages = [];
+
+    for (let k = 0; k < languageCount; k++) {
+        languages.push(
+            translations[k]?.language || `Translation ${k + 1}`
+        );
+    }
+
+
     // Process every instance.
     instances.forEach((instanceLines, instanceIndex) => {
-        processInstance(instanceLines, instanceIndex);
+        processInstance(instanceLines, instanceIndex, languages);
     });
+
+    createLanguageControls(languages);
 }
 
 
-function processInstance(lines, instanceIndex) {
+function processInstance(lines, instanceIndex, languages) {
 
     /*
      * Find the first line without "=".
      *
      * Everything before it consists of
-     * Pāḷi = English correspondence lines.
+     * Pāḷi = translation = translation ...
+     * correspondence lines.
      *
-     * That first line is the vector.
+     * From that line on, every line is a vector:
+     * the first vector gives the order of the first
+     * translation, the second vector the order of the
+     * second translation, and so on.
      */
     let vectorIndex = -1;
 
@@ -229,7 +293,7 @@ function processInstance(lines, instanceIndex) {
 
 
     const correspondenceLines = lines.slice(0, vectorIndex);
-    const vectorLine = lines[vectorIndex];
+    const vectorLines = lines.slice(vectorIndex);
 
 
     const entries = parseEntries(
@@ -242,20 +306,43 @@ function processInstance(lines, instanceIndex) {
     }
 
 
-    const englishParts = parseVector(
-        vectorLine,
-        entries,
-        instanceIndex
-    );
+    /*
+     * One list of parts per language.
+     *
+     * A language without a vector in this instance
+     * is simply not shown for this instance.
+     */
+    const translationParts = [];
 
-    if (!englishParts) {
-        return;
+    for (let k = 0; k < vectorLines.length; k++) {
+
+        if (vectorLines[k].includes("=")) {
+            showError(
+                `Instance ${instanceIndex + 1}: a line with "=" ` +
+                `comes after the vector.`
+            );
+            return;
+        }
+
+        const parts = parseVector(
+            vectorLines[k],
+            entries,
+            k,
+            instanceIndex,
+            languages[k]
+        );
+
+        if (!parts) {
+            return;
+        }
+
+        translationParts.push(parts);
     }
 
 
     createInstance(
         entries,
-        englishParts,
+        translationParts,
         instanceIndex
     );
 }
@@ -268,44 +355,42 @@ function parseEntries(lines, instanceIndex) {
 
     lines.forEach((line, index) => {
 
-        const equalSign = line.indexOf("=");
+        /*
+         * Pāḷi = first translation = second translation ...
+         */
+        const columns = line.split("=");
 
-        if (equalSign === -1) {
-            showError(
-                `Instance ${instanceIndex + 1}, line ${index + 1}: ` +
-                `missing "=".`
-            );
-            return;
-        }
-
-
-        let paali = line
-            .substring(0, equalSign)
-            .trim();
-
-        let english = line
-            .substring(equalSign + 1)
-            .trim();
+        let paali = columns[0].trim();
 
 
         /*
-         * Optional details after ";"
+         * Optional details after ";" in each translation.
          *
          * They are currently stored but not displayed.
          */
-        let details = "";
+        const translations = [];
+        const details = [];
 
-        const semicolon = english.indexOf(";");
+        for (const column of columns.slice(1)) {
 
-        if (semicolon !== -1) {
+            let translation = column.trim();
+            let detail = "";
 
-            details = english
-                .substring(semicolon + 1)
-                .trim();
+            const semicolon = translation.indexOf(";");
 
-            english = english
-                .substring(0, semicolon)
-                .trim();
+            if (semicolon !== -1) {
+
+                detail = translation
+                    .substring(semicolon + 1)
+                    .trim();
+
+                translation = translation
+                    .substring(0, semicolon)
+                    .trim();
+            }
+
+            translations.push(translation);
+            details.push(detail);
         }
 
 
@@ -326,7 +411,7 @@ function parseEntries(lines, instanceIndex) {
             id: `i${instanceIndex}-t${index + 1}`,
             number: index + 1,
             paali: paali,
-            english: english,
+            translations: translations,
             details: details,
             startsWithHyphen: startsWithHyphen,
             endsWithHyphen: endsWithHyphen
@@ -338,7 +423,7 @@ function parseEntries(lines, instanceIndex) {
 }
 
 
-function parseVector(vectorLine, entries, instanceIndex) {
+function parseVector(vectorLine, entries, languageIndex, instanceIndex, language) {
 
     const tokens = vectorLine.trim().split(/\s+/);
 
@@ -357,7 +442,7 @@ function parseVector(vectorLine, entries, instanceIndex) {
             if (number < 1 || number > entries.length) {
 
                 showError(
-                    `Instance ${instanceIndex + 1}: ` +
+                    `Instance ${instanceIndex + 1} (${language}): ` +
                     `vector refers to entry ${number}, ` +
                     `but there are only ${entries.length} entries.`
                 );
@@ -368,11 +453,24 @@ function parseVector(vectorLine, entries, instanceIndex) {
 
             const entry = entries[number - 1];
 
+            const text = entry.translations[languageIndex];
+
+            if (!text) {
+
+                showError(
+                    `Instance ${instanceIndex + 1} (${language}): ` +
+                    `entry ${number} ("${entry.paali}") ` +
+                    `has no ${language} translation.`
+                );
+
+                return null;
+            }
+
 
             result.push({
                 type: "entry",
                 id: entry.id,
-                text: entry.english
+                text: text
             });
 
         } else {
@@ -399,7 +497,7 @@ function parseVector(vectorLine, entries, instanceIndex) {
 }
 
 
-function createInstance(entries, englishParts, instanceIndex) {
+function createInstance(entries, translationParts, instanceIndex) {
 
     const instance = document.createElement("div");
 
@@ -410,108 +508,193 @@ function createInstance(entries, englishParts, instanceIndex) {
      * =====================================
      * PĀḶI
      * =====================================
+     *
+     * Headings have no entries, so they have no Pāḷi line.
      */
 
-    const paaliLine = document.createElement("div");
+    if (entries.length > 0) {
 
-    paaliLine.className = "paali-line";
+        const paaliLine = document.createElement("div");
 
-
-    entries.forEach((entry, index) => {
-
-        const span = document.createElement("span");
-
-        span.className = "alignment";
-        span.dataset.id = entry.id;
-
-        span.textContent = entry.paali;
-
-        addHoverEvents(span);
-
-        paaliLine.appendChild(span);
+        paaliLine.className = "paali-line";
 
 
-        /*
-         * Decide whether to put a space after this
-         * Pāḷi element.
-         *
-         * Example:
-         *
-         *     dukkha- + -nirodhaṃ
-         *
-         * becomes:
-         *
-         *     dukkhanirodhaṃ
-         */
-        if (index < entries.length - 1) {
-
-            const next = entries[index + 1];
-
-            const sameWord =
-                entry.endsWithHyphen ||
-                next.startsWithHyphen;
-
-
-            if (!sameWord) {
-
-                paaliLine.appendChild(
-                    document.createTextNode(" ")
-                );
-            }
-        }
-    });
-
-
-    /*
-     * =====================================
-     * ENGLISH
-     * =====================================
-     */
-
-    const englishLine = document.createElement("div");
-
-    englishLine.className = "english-line";
-
-
-    englishParts.forEach((part, index) => {
-
-        if (part.type === "entry") {
+        entries.forEach((entry, index) => {
 
             const span = document.createElement("span");
 
             span.className = "alignment";
-            span.dataset.id = part.id;
+            span.dataset.id = entry.id;
 
-            span.textContent = part.text;
+            span.textContent = entry.paali;
 
             addHoverEvents(span);
 
-            englishLine.appendChild(span);
-
-        } else {
-
-            englishLine.appendChild(
-                document.createTextNode(part.text)
-            );
-        }
+            paaliLine.appendChild(span);
 
 
-        /*
-         * Put a space between vector elements.
-         */
-        if (index < englishParts.length - 1) {
+            /*
+             * Decide whether to put a space after this
+             * Pāḷi element.
+             *
+             * Example:
+             *
+             *     dukkha- + -nirodhaṃ
+             *
+             * becomes:
+             *
+             *     dukkhanirodhaṃ
+             */
+            if (index < entries.length - 1) {
 
-            englishLine.appendChild(
-                document.createTextNode(" ")
-            );
-        }
+                const next = entries[index + 1];
+
+                const sameWord =
+                    entry.endsWithHyphen ||
+                    next.startsWithHyphen;
+
+
+                if (!sameWord) {
+
+                    paaliLine.appendChild(
+                        document.createTextNode(" ")
+                    );
+                }
+            }
+        });
+
+        instance.appendChild(paaliLine);
+    }
+
+
+    /*
+     * =====================================
+     * TRANSLATIONS (one line per language)
+     * =====================================
+     */
+
+    translationParts.forEach((parts, languageIndex) => {
+
+        const translationLine = document.createElement("div");
+
+        translationLine.className =
+            `translation-line lang-${languageIndex}`;
+
+        translationLine.dataset.lang = languageIndex;
+
+
+        parts.forEach((part, index) => {
+
+            if (part.type === "entry") {
+
+                const span = document.createElement("span");
+
+                span.className = "alignment";
+                span.dataset.id = part.id;
+
+                span.textContent = part.text;
+
+                addHoverEvents(span);
+
+                translationLine.appendChild(span);
+
+            } else {
+
+                translationLine.appendChild(
+                    document.createTextNode(part.text)
+                );
+            }
+
+
+            /*
+             * Put a space between vector elements.
+             */
+            if (index < parts.length - 1) {
+
+                translationLine.appendChild(
+                    document.createTextNode(" ")
+                );
+            }
+        });
+
+        instance.appendChild(translationLine);
     });
 
 
-    instance.appendChild(paaliLine);
-    instance.appendChild(englishLine);
-
     container.appendChild(instance);
+}
+
+
+/*
+ * Checkboxes to show or hide each translation.
+ *
+ * Only shown when a text has more than one language.
+ * The reader's choice is remembered in the browser.
+ */
+function createLanguageControls(languages) {
+
+    if (languages.length < 2) {
+        return;
+    }
+
+    const controls = document.createElement("div");
+
+    controls.className = "language-controls";
+
+
+    languages.forEach((language, languageIndex) => {
+
+        const storageKey = `paali2english.show.${language}`;
+
+        let visible = true;
+
+        try {
+            visible = localStorage.getItem(storageKey) !== "hidden";
+        } catch (error) {
+            // Storage may be unavailable; show everything.
+        }
+
+
+        const label = document.createElement("label");
+
+        const checkbox = document.createElement("input");
+
+        checkbox.type = "checkbox";
+        checkbox.checked = visible;
+
+        label.appendChild(checkbox);
+        label.appendChild(document.createTextNode(" " + language));
+
+        controls.appendChild(label);
+
+
+        const apply = () => {
+
+            container.classList.toggle(
+                `hide-lang-${languageIndex}`,
+                !checkbox.checked
+            );
+        };
+
+        checkbox.addEventListener("change", () => {
+
+            apply();
+
+            try {
+                localStorage.setItem(
+                    storageKey,
+                    checkbox.checked ? "shown" : "hidden"
+                );
+            } catch (error) {
+                // Ignore: the choice just won't be remembered.
+            }
+        });
+
+        apply();
+    });
+
+
+    container.parentNode.insertBefore(controls, container);
 }
 
 

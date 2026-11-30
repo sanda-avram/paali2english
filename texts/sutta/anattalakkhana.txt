@@ -1,91 +1,118 @@
-Evaṃ = Thus
-me = have I 
-sutaṃ, = heard.
-ekaṃ = At one
-samayaṃ = time
-Bhagavā = the Blessed One
-Bārāṇasiyaṃ = at Bārāṇasī
-viharati = was dwelling
-Isipatane = at Isipatana.
-Migadāye. = in the Deer Park 
-1 2 3 4 5 6 8 7 10 9
+Evaṃ = Thus = Așa = So
+me = have I = am = habe ich
+sutaṃ, = heard. = auzit. = gehört.
+ekaṃ samayaṃ = At one time = Odată, = Einmal
+Bhagavā = the Blessed One = Cel Binecuvântat = der Erhabene
+Bārāṇasiyaṃ = at Bārāṇasī = la Bārāṇasī, = in Bārāṇasī
+viharati = was dwelling = se afla = weilte
+Isipatane = at Isipatana. = de la Isipatana. = bei Isipatana
+Migadāye. = in the Deer Park = în Parcul Cerbilor = im Hirschpark
+1 2 3 4 5 7 6 9 8
+1 2 3 4 5 7 6 9 8
+1 2 3 4 7 5 6 9 8
 
-Tatra = There
-kho = indeed, 
-Bhagavā = the Blessed One 
-pañca- =  of five
--vaggiye = the group 
-bhikkhū = bhikkhus 
-āmantesi: =  addressed,
-Bhikkhavo’ti. = saying, “Bhikkhus!”
-1 2 3 5 4 6 7 8
 
-Bhadante’ti = “Venerable Sir,”
-te bhikkhū = those bhikkhus  
-Bhagavato = to the Blessed One.
-paccassosuṃ. = replied
-Bhagavā = The Blessed One
-etadavoca: = said this: 
-1 2 4 3 5 6
+Tatra = There, = Acolo, = Dort 
+kho = indeed, = într-adevăr, = nun
+Bhagavā = the Blessed One = Cel Binecuvântat = der Erhabene
+pañca- =  of five = de cinci = der fünf
+-vaggiye = the group = grupului =  an die Gruppe
+bhikkhū = bhikkhus, = călugări, = Bhikkhus
+āmantesi: =  addressed = s-a adresat = wandte sich
+Bhikkhavo- = “Bhikkhus!” = „Călugări!” = „Bhikkhus!“
+- ’ti. = saying: =  spunând: = mit den Worten: 
+1 2 3 7 5 4 6 9 8
+1 2 3 7 5 4 6 9 8
+1 2 7 3 5 4 6 9 8
+
+
+Bhadante’ti = “Venerable Sir,” = „Venerabile”, = „Ehrwürdiger Herr“,
+te bhikkhū = those bhikkhus = acei călugări = jene Bhikkhus
+Bhagavato = to the Blessed One. = Celui Binecuvântat. = dem Erhabenen.
+paccassosuṃ. = replied = au răspuns = antworteten
+Bhagavā = The Blessed One = Cel Binecuvântat = Der Erhabene
+etadavoca: = said this: = a spus următoarele: = sprach Folgendes:
+1 4 2 3 5 6
+1 4 2 3 5 6
+1 4 2 3 5 6
 
 [ 1. Rūpa - Form ]
+[ 1. Rūpa - Formă ]
+[ 1. Rūpa - Form ]
 
-Rūpaṃ = form
-bhikkhave = Bhikkhus,
-anattā, = is not-self.
-rūpañ ca h’idaṃ = If form
-bhikkhave = bhikkhus,
-attā = self,
-abhavissa, = were
-2 1 3 4 5 7 6 
+Rūpaṃ = Form, = Forma, = Die Form,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
+anattā, = is not-self. = nu este sine. = ist nicht Selbst.
+rūpañ ca h’idaṃ = If form, = Dacă forma, =  Wenn die Form,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche, 
+attā = self, =  sine, = Selbst
+abhavissa, = were =  ar fi = wäre,
+1 2 3 4 5 7 6 
+1 2 3 4 5 7 6 
+1 2 3 4 5 6 7 
 
-na- = would not 
--yidaṃ = then 
-rūpaṃ = form 
-ābādhāya = to affliction,
-saṃvatteyya, = lead
-labbhetha = it would be possible
-ca = and
-rūpe: = with regard to form, 
+
+na = would not = nu ar = nicht
+yidaṃ = then = atunci = dann 
+rūpaṃ = form = forma = die Form
+ābādhāya = to affliction, = la suferință, = zu Leid
+saṃvatteyya, = lead = duce = führen,
+labbhetha = one could exercise control = s-ar putea exercita control = beherrschen,
+ca = and = și = und 
+rūpe: = over form, = asupra formei, = die Form
 2 3 1 5 4 7 6 8
+2 3 1 5 4 7 6 8
+2 würde 3 1 4 5 7 man könnte 8 6
 
-Evaṃ = thus,
-me = ‘May my
-rūpaṃ = form
-hotu, = be
-evaṃ = thus.’
-me = may my 
-rūpaṃ = form
-mā ahosī’- = not be
--ti. = to say: 
-9 2 3 4 1 6 7 8 5 
-      
-Yasmā ca kho = But because
-bhikkhave = bhikkhus,
-rūpaṃ = form
-anattā, = is not-self,
-tasmā = therefore
-rūpaṃ = form
-ābādhāya = to affliction,
-saṃvattati, = leads
-1 2 3 4 5 6 8 7
 
-na = it is not
-ca = and 
-labbhati = possible
-rūpe: = of form:
-Evaṃ = thus,
-me = 'May my
-rūpaṃ = form
-hotu, = be
-evaṃ = thus.'
-me = may my
-rūpaṃ = form
-mā ahosī- = not be
--’ti. = to say 
-2 1 3 13 4 6 7 8 5 10 11 12 9
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+rūpaṃ = form = forma = Form 
+hotu, = be = să fie = sein,
+evaṃ = thus.’ = astfel.” = so 
+me = my = mea = meine
+rūpaṃ = form = forma = Form
+mā = not = să nu = nicht 
+ahosī’- = be = fie = sein.“
+-ti. = so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+10 ‘May 2 3 4 1 may 6 7 8 9 5 
+10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
+10 „Möge 2 3 1 4 möge 6 7 8 5 9 
+
+Yasmā = because, = deoarece, = da,
+ca kho = But  = Dar = Aber
+bhikkhave = bhikkhus, = călugări, = ihr Mönche,
+rūpaṃ = form = forma = die Form
+anattā, = is not-self, = nu este sine, = nicht Selbst ist,
+tasmā = therefore = de aceea = deshalb
+rūpaṃ = form = forma = die Form
+ābādhāya = to affliction, = la suferință, = zu Leiden,
+saṃvattati, = leads = duce = führt
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 9 7 8
+
+na = not = nu = micht
+ca = and = și = und
+labbhati = one can = se poate = man kann
+rūpe: = of form: = despre formă: = über die Form
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+rūpaṃ = form = forma = Form
+hotu, = be = să fie = sein,
+evaṃ = thus.' = astfel.” = so
+me = my = mea = meine
+rūpaṃ = form = forma = Form
+mā = not = să nu = nicht
+ahosī- = be = fie = sein.“
+-’ti. = say = spune = sagen:
+2 3 1 14 4 'May 6 7 8 5 may 10 11 12 13 9
+2 1 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 3 4 1 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
 [ 2. Vedanā - Feeling ]
+[ 2. Vedanā – Senzație ]
+[ 2. Vedanā – Empfindung ]
 
 Vedanā = feeling
 bhikkhave = Bhikkhus,
@@ -143,6 +170,8 @@ mā ahosī- = not be
 2 1 3 13 4 6 7 8 5 10 11 12 9
 
 [ 3. Saññā - Perception ]
+[ 3. Saññā – Percepție ]
+[ 3. Saññā – Wahrnehmung ]
 
 Saññā = perception
 bhikkhave = Bhikkhus,
@@ -200,6 +229,8 @@ mā ahosī- = not be
 2 1 3 13 4 6 7 8 5 10 11 12 9
 
 [ 4. Saṅkhārā - Formations ]
+[ 4. Saṅkhārā – Formațiuni ]
+[ 4. Saṅkhārā – Bildungen ]
 
 Saṅkhārā = formations
 bhikkhave = Bhikkhus,
@@ -257,6 +288,8 @@ mā ahesun- = not be
 2 1 3 13 4 6 7 8 5 10 11 12 9
 
 [ 5. Viññāṇa - Consciousness ]
+[ 5. Viññāṇa – Conștiință ]
+[ 5. Viññāṇa – Bewusstsein ]
 
 Viññāṇaṃ = consciousness
 bhikkhave = Bhikkhus,
