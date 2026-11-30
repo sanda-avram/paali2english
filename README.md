@@ -26,6 +26,8 @@ Each text is a plain `.txt` file. You write one `Pāḷi = English` pair per lin
 
 That's all the website needs. You don't need to know any programming to add or correct a text.
 
+A text can also have **more than one translation** (for example English and Romanian): add another `= …` to each line and a second line of numbers. Readers choose which translations to show with checkboxes at the top of the page.
+
 ## Want to help?
 
 Contributions are very welcome: new texts, better translations, corrections to the Pāḷi or to the alignments.

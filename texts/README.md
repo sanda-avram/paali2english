@@ -1,6 +1,6 @@
 # The texts
 
-This directory contains the Pāḷi texts and their English translations used by Pāḷi2English.
+This directory contains the Pāḷi texts and their translations used by Pāḷi2English.
 
 Each text is stored as a plain-text (`.txt`) file. The files contain the Pāḷi–English correspondence information used by the Pāḷi2English rendering engine.
 
@@ -36,12 +36,14 @@ Each text is represented by an object in the `texts` array:
         "name": "Digital Pāḷi Reader",
         "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=d.0.2.0.0.0.0.a&para=83"
     },
-    "translation": {
-        "language": "English",
-        "translator": "Sanda-Maria Avram",
-        "date": "2026-08-27",
-        "revision": "1.1"
-    }
+    "translations": [
+        {
+            "language": "English",
+            "translator": "Sanda-Maria Avram",
+            "date": "2026-08-27",
+            "revision": "1.1"
+        }
+    ]
 }
 ```
 
@@ -161,11 +163,28 @@ For example:
 }
 ```
 
-### `translation`
+### `translations`
 
-Information about the translation included in the text file.
+A list with one item for each translation in the text file.
 
-#### `translation.language`
+The order of the list must match the order of the `=` columns in the `.txt` file. The first item describes the text after the first `=` (and the first number line), the second item describes the text after the second `=` (and the second number line), and so on.
+
+For example, a text with English and Romanian:
+
+```json
+"translations": [
+    { "language": "English",  "translator": "…", "date": "2026-08-27", "revision": "1.1" },
+    { "language": "Română",   "translator": "…", "date": "2026-11-30", "revision": "1.0" }
+]
+```
+
+The `language` value is also the label of the checkbox readers use to show or hide that translation, so write it as you want readers to see it.
+
+Older entries may use a single `"translation": { … }` object instead of a list. This still works and means a text with one translation.
+
+Each item has the following fields.
+
+#### `translations[].language`
 
 The language of the translation.
 
@@ -176,11 +195,11 @@ English
 Romanian
 ```
 
-#### `translation.translator`
+#### `translations[].translator`
 
 The person responsible for the translation.
 
-#### `translation.date`
+#### `translations[].date`
 
 The date of the translation or the date of the current revision, in `YYYY-MM-DD` format.
 
@@ -190,7 +209,7 @@ For example:
 2026-08-27
 ```
 
-#### `translation.revision`
+#### `translations[].revision`
 
 The revision number of the translation.
 

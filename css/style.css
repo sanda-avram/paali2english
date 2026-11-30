@@ -35,15 +35,55 @@ h1 {
     margin-bottom: 0;
 }
 
-/* English line */
+/* One block: a Pāḷi line followed by its translation lines */
 
-.english-line {
+.paali-instance {
+    margin-bottom: 1.5em;
+}
+
+/* Translation lines (English, Romanian, ...) */
+
+.translation-line {
     font-family: Georgia, serif;
     font-size: 20px;
-    line-height: 1.8;
-    margin-top: -.5em;
-    margin-bottom: 1.5em;
+    line-height: 1.6;
     font-style: italic;
+}
+
+.paali-line + .translation-line {
+    margin-top: -.3em;
+}
+
+/* Second and further translations: a little lighter */
+
+.translation-line + .translation-line {
+    color: #555;
+}
+
+/* Hidden by the language checkboxes */
+
+.hide-lang-0 .lang-0,
+.hide-lang-1 .lang-1,
+.hide-lang-2 .lang-2,
+.hide-lang-3 .lang-3,
+.hide-lang-4 .lang-4,
+.hide-lang-5 .lang-5 {
+    display: none;
+}
+
+/* Language checkboxes */
+
+.language-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: 0 0 24px;
+    font-size: 16px;
+}
+
+.language-controls label {
+    cursor: pointer;
+    user-select: none;
 }
 
 /*
