@@ -1,43 +1,235 @@
 # Contributing to Pāḷi2English
 
-Contributions are welcome.
+Thank you for wanting to help! This guide explains everything you need, step by step. **You don't need to know any programming.** A text is a plain `.txt` file you can write in any text editor.
 
-Pāḷi2English is intended as an open resource for reading, chanting, and studying Pāḷi texts with English translations.
+**Contents**
 
-## Contributing texts
+1. [Ways to contribute](#1-ways-to-contribute)
+2. [The text format, step by step](#2-the-text-format-step-by-step)
+3. [Cheat sheet](#3-cheat-sheet)
+4. [Common mistakes](#4-common-mistakes)
+5. [Translation guidelines](#5-translation-guidelines)
+6. [Adding a new text](#6-adding-a-new-text)
+7. [Sending your contribution](#7-sending-your-contribution)
 
-New Pāḷi texts and chanting texts are welcome. Texts should follow the data format described in `texts/README.md`.
+---
 
-Please make sure that:
+## 1. Ways to contribute
 
-- the Pāḷi text is checked carefully;
-- the English translation is your own work or is appropriately licensed for inclusion;
-- source information is provided whenever possible;
-- the Pāḷi–English correspondences follow the project's text format.
+- **Correct something.** This can be a typo in the Pāḷi, a better English word, or a wrong highlight.
+- **Add a new text.** This can be a sutta, part of a sutta, or a chanting text.
+- **Improve the website.** This means the HTML, CSS, or JavaScript.
 
-## Corrections and improvements
+If you are unsure about a change, [open an issue](https://github.com/sanda-avram/paali2english/issues) first and ask.
 
-Corrections to Pāḷi text, translations, alignments, metadata, or the website code are welcome.
+---
 
-If you are unsure about a proposed change, please open an issue before making a substantial contribution.
+## 2. The text format, step by step
 
-## Pull requests
+The goal is not just *another* English translation. The goal is a translation where every Pāḷi word can be **traced** to its English meaning. On the website, hovering a word highlights its partner in the other language.
 
-Please keep pull requests focused on a particular change or addition and provide a short explanation of what was changed.
+### Step 1: Write one `Pāḷi = English` line per word
 
-Thank you for helping make Pāḷi texts more accessible to readers and practitioners.
+Take a short sentence and put each Pāḷi word (or small phrase) on its own line, in the **original Pāḷi order**. After the `=` write its English translation.
 
-## Contributing a new text
+```text
+Buddhaṃ = the Buddha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+```
 
-When adding a new text:
+### Step 2: Add one line of numbers: the English order
 
-1. Place the `.txt` file in the appropriate `texts/chanting/` or `texts/sutta/` directory.
-2. Add the corresponding metadata entry to `data/texts.json`.
-3. Make sure the `id` is unique.
-4. Make sure the `file` path exactly matches the location and filename of the `.txt` file.
-5. Provide source information whenever possible.
-6. Provide complete translation information: language, translator, date, and revision.
-7. Check the Pāḷi text and its Pāḷi–English alignments carefully.
-8. Test the text through the website before submitting the contribution.
+The lines above are counted **1, 2, 3, …** from the top. Below them, write the numbers in the order the English should be **read**:
 
-See [`texts/README.md`](texts/README.md) for the complete metadata and text-file format.
+```text
+Buddhaṃ = the Buddha
+saraṇaṃ = for refuge.
+gacchāmi. = I go to
+3 1 2
+```
+
+`3 1 2` means: first the English of line 3 (*I go to*), then line 1 (*the Buddha*), then line 2 (*for refuge.*).
+
+Here is what you wrote, and what the website shows:
+
+![A block in the text file and the result on the website](docs/images/format-basic.svg)
+
+- The **Pāḷi line** is always shown in the order you wrote it.
+- The **English line** is built from the numbers.
+
+These lines together (the `=` lines plus the number line) are called a **block**. A block normally holds one sentence or one phrase.
+
+### Step 3: Separate blocks with an empty line
+
+Put an **empty line** between blocks. Each block is shown on the website as one Pāḷi line with its English line underneath.
+
+**Counting starts again at 1 in every block.** Number 1 is always the first line after the empty line.
+
+```text
+Buddhaṃ = the Buddha          ← 1
+saraṇaṃ = for refuge.         ← 2
+gacchāmi. = I go to           ← 3
+3 1 2
+                              ← empty line: new block, counting restarts
+Dutiyampi = A second time,    ← 1
+buddhaṃ = the Buddha          ← 2
+saraṇaṃ = for refuge.         ← 3
+gacchāmi. = I go to           ← 4
+1 4 2 3
+```
+
+(The `← 1` notes are only here to explain. Don't type them in the file.)
+
+### Step 4 (optional): Two extra tricks
+
+![Joined words and added English words](docs/images/format-extras.svg)
+
+**a) A hyphen glues two lines into one Pāḷi word.**
+Pāḷi compounds can be split so that each part gets its own translation. Put a `-` at the **end** of the first part and at the **start** of the next part:
+
+```text
+dukkha- = Suffering
+-nirodhaṃ = the Cessation
+```
+
+The website shows one word, **dukkhanirodhaṃ**, but each half highlights its own English.
+
+**b) Words in the number line that are not numbers are added to the English as they are.**
+English sometimes needs a small word that has no Pāḷi partner, such as *is*, *of*, or *with*. Just write it in the number line:
+
+```text
+3 2 1 4 is 7 8 of 6 of 5
+```
+
+gives *“And indeed this, monks, **is** The Noble Truth **of** the Cessation **of** Suffering”*. These added words are not highlighted, because they have no Pāḷi partner.
+
+### Step 5 (optional): More features
+
+**Several Pāḷi words on one line.** If a group of Pāḷi words is best translated as a unit, put them on one line:
+
+```text
+rūpañ ca h’idaṃ = If form
+```
+
+**Headings.** A block made of just one line of text, with no `=`, is shown as a heading:
+
+```text
+[ 1. Rūpa - Form ]
+```
+
+Write the section number as `1.` (with a dot) and not as a bare `1`. A bare number would be read as a reference to line 1.
+
+**Notes.** Anything after a `;` in the English part is a note for translators. It is saved in the file but **not shown** on the website:
+
+```text
+asesa- = complete ; literally: without remainder
+```
+
+---
+
+## 3. Cheat sheet
+
+| You write | Meaning |
+|---|---|
+| `Pāḷi = English` | One word or phrase and its translation |
+| a line of numbers, e.g. `3 1 2` | The English order. It must be the **last line of the block**. |
+| an empty line | A new block starts, and counting restarts at 1 |
+| `dukkha-` then `-nirodhaṃ` | The two parts are joined into one Pāḷi word: *dukkhanirodhaṃ* |
+| a word in the number line, e.g. `is` | An English word added with no Pāḷi partner |
+| `English ; note` | The note after `;` is not shown |
+| `[ 1. Heading ]` alone in a block | A heading |
+
+---
+
+## 4. Common mistakes
+
+| Problem on the website | Likely cause |
+|---|---|
+| An English word is **missing** | Its number is not in the number line. |
+| An English word appears **twice** | Its number is in the number line twice. |
+| Error: *“vector refers to entry 9, but there are only 8 entries”* | A number is larger than the number of `=` lines in that block. Recount: line 1 is the first line after the empty line. |
+| Error: *“no vector found”* | The block has no number line at the end. |
+| A whole sentence is **missing** | The empty line before it is missing. Everything after the number line in a block is ignored. |
+| A Pāḷi word is split by a space, or two words are stuck together | Check the hyphens (`word-` and `-word`). |
+
+**Before sending, check your text on the website.** See [section 6](#6-adding-a-new-text), step 3.
+
+---
+
+## 5. Translation guidelines
+
+1. **Keep the original Pāḷi order.** Never rearrange the Pāḷi lines to fit English. The number line takes care of English word order.
+2. **Translate meaning, not just single words.** Several Pāḷi words may form one meaningful English expression.
+3. **One-to-many and many-to-one are both fine.** One Pāḷi word may need several English words, and several Pāḷi words may share one English expression.
+4. **Use meaningful grammatical units.** Group particles, words, or constructions when translating them separately would be misleading.
+5. **Split compounds when it helps.** Use the hyphen trick to show how a compound is built.
+6. **Be faithful *and* readable.** The English should stay close to the Pāḷi and still read as clear, natural English.
+7. **Be consistent.** The same Pāḷi term should usually get the same English translation throughout a text, unless the context requires otherwise.
+8. **Check the Pāḷi carefully** against a reliable source, and say which source you used.
+9. **Only contribute translations you made yourself** or that are licensed for inclusion.
+
+---
+
+## 6. Adding a new text
+
+### Step 1: Create the `.txt` file
+
+Put it in `texts/sutta/` for suttas or `texts/chanting/` for chanting texts. Use lowercase letters and hyphens in the file name, for example `texts/sutta/anattalakkhana.txt`. Save the file as **UTF-8** so that letters like ā, ṃ, ṇ, and ḷ display correctly.
+
+### Step 2: Add an entry to `data/texts.json`
+
+This tells the website the text exists. Copy an existing entry and change the values:
+
+```json
+{
+    "id": "anattalakkhana",
+    "type": "sutta",
+    "scope": "full",
+    "reference": "SN 22.59",
+    "title": "Anattalakkhaṇa Sutta",
+    "subtitle": "The Characteristic of Nonself",
+    "file": "texts/sutta/anattalakkhana.txt",
+    "source": {
+        "name": "Digital Pāḷi Reader",
+        "url": "https://www.digitalpalireader.online/..."
+    },
+    "translation": {
+        "language": "English",
+        "translator": "Your Name",
+        "date": "2026-11-30",
+        "revision": "1.0"
+    }
+}
+```
+
+The most important fields:
+
+- **`id`** must be unique. Use lowercase letters, numbers, and hyphens. It appears in the web address (`text.html?id=anattalakkhana`).
+- **`file`** must match the path and file name of your `.txt` file **exactly**.
+- **`type`** is `sutta` or `chanting`.
+- **`scope`** is `full` for a complete text, or `fragment` for a part of a text. For a fragment, also add `"paragraph": "3"`.
+
+All the fields are described in [`texts/README.md`](texts/README.md).
+
+Entries in the list are separated by commas. A missing or extra comma is the most common reason the whole list stops loading.
+
+### Step 3: Check it in your browser
+
+From the project folder, run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/text.html?id=your-id`. Read through every block and hover over a few words in each.
+
+---
+
+## 7. Sending your contribution
+
+**With GitHub:** fork the repository, make your changes, and open a pull request. Keep each pull request to one text or one kind of change, and write a sentence about what you changed.
+
+**Without GitHub or git:** [open an issue](https://github.com/sanda-avram/paali2english/issues) and paste your `.txt` content and the details of the text (title, reference, source). The maintainer will add it for you.
+
+Thank you for helping make Pāḷi texts more accessible to readers and practitioners. 🙏
