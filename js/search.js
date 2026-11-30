@@ -43,18 +43,26 @@ fetch("data/texts.json")
 
 searchInput.addEventListener("input", function () {
 
-    const query = searchInput.value
-        .trim()
-        .toLowerCase();
+    /*
+     * Every word typed must appear somewhere,
+     * in any order: "Sanda Avram" finds
+     * "Sanda-Maria Avram", "pali" finds "Pāḷi".
+     */
+    const words = normalizeForSearch(searchInput.value)
+        .split(" ")
+        .filter(word => word !== "");
 
-    if (query === "") {
+    if (words.length === 0) {
         displayCatalogue(texts);
         return;
     }
 
-    const filtered = texts.filter(text =>
-        searchableText(text).includes(query)
-    );
+    const filtered = texts.filter(text => {
+
+        const haystack = searchableText(text);
+
+        return words.every(word => haystack.includes(word));
+    });
 
     displayCatalogue(filtered);
 });
@@ -68,7 +76,7 @@ searchInput.addEventListener("input", function () {
 
 function searchableText(text) {
 
-    return [
+    const searchable = [
         text.id,
         text.type,
         text.scope,
@@ -88,8 +96,31 @@ function searchableText(text) {
 
     ]
         .filter(value => value !== undefined && value !== null)
-        .join(" ")
-        .toLowerCase();
+        .join(" ");
+
+    return " " + normalizeForSearch(searchable) + " ";
+}
+
+
+
+/*
+ * Make text easy to compare:
+ *
+ *     - lowercase;
+ *     - without diacritics (Pāḷi → pali, Română → romana);
+ *     - hyphens and punctuation become spaces
+ *       (Sanda-Maria → sanda maria), but dots stay
+ *       so that references like 22.59 still match.
+ */
+
+function normalizeForSearch(value) {
+
+    return String(value)
+        .normalize("NFD")
+        .replace(/\p{M}/gu, "")
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}.]+/gu, " ")
+        .trim();
 }
 
 
