@@ -114,19 +114,30 @@ function renderText(text) {
     header.appendChild(title);
 
     /*
-     * Subtitle.
+     * Subtitles: one per translation, hidden together
+     * with that translation by the language checkboxes.
+     *
+     * An older top-level "subtitle" is used for the
+     * first translation when it has none of its own.
      */
-    if (text.subtitle) {
+    getTranslations(text).forEach((translation, k) => {
+
+        const value = translation.subtitle
+            || (k === 0 ? text.subtitle : undefined);
+
+        if (!value) {
+            return;
+        }
 
         const subtitle =
             document.createElement("p");
 
-        subtitle.className = "subtitle";
+        subtitle.className = `subtitle lang-${k}`;
 
-        subtitle.textContent = text.subtitle;
+        subtitle.textContent = value;
 
         header.appendChild(subtitle);
-    }
+    });
 
     /*
      * Load the text file.
@@ -464,7 +475,11 @@ function parseVector(vectorLine, entries, languageIndex, instanceIndex, language
 
             const text = entry.translations[languageIndex];
 
-            if (!text) {
+            /*
+             * An empty translation ("-s- =") is allowed:
+             * only a missing column is an error.
+             */
+            if (text === undefined) {
 
                 showError(
                     `Instance ${instanceIndex + 1} (${language}): ` +
@@ -679,7 +694,8 @@ function createLanguageControls(languages) {
 
         const apply = () => {
 
-            container.classList.toggle(
+            // On <body>, so it also hides the subtitles in the header.
+            document.body.classList.toggle(
                 `hide-lang-${languageIndex}`,
                 !checkbox.checked
             );

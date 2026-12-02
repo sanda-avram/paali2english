@@ -6,7 +6,6 @@
             "scope": "full",
             "reference": "SN 22.59",
             "title": "Anattalakkhaṇa Sutta",
-            "subtitle": "The Characteristic of Nonself",
             "file": "texts/sutta/anattalakkhana.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
@@ -15,18 +14,21 @@
             "translations": [
                 {
                     "language": "English",
+                    "subtitle": "Discourse on the Characteristic of Non-Self",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-11-30",
                     "revision": "1.0"
                 },
                 {
                     "language": "Română",
+                    "subtitle": "Discursul despre caracteristica non-sinelui",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-11-30",
                     "revision": "1.0"
                 },
                 {
                     "language": "Deutsch",
+                    "subtitle": "Lehrrede über das Merkmal des Nicht-Selbst",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-11-30",
                     "revision": "1.0"
@@ -40,7 +42,6 @@
             "paragraph": "3",
             "reference": "SN 56.11",
             "title": "Dhammacakkappavattana Sutta",
-            "subtitle": "The Four Noble Truths",
             "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
@@ -49,6 +50,7 @@
             "translations": [
                 {
                     "language": "English",
+                    "subtitle": "The Four Noble Truths",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-08-27",
                     "revision": "1.1"
@@ -60,7 +62,6 @@
             "type": "chanting",
             "scope": "full",
             "title": "Tisaraṇa",
-            "subtitle": "The Three Refuges",
             "file": "texts/chanting/tisaranagamana.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
@@ -69,6 +70,7 @@
             "translations": [
                 {
                     "language": "English",
+                    "subtitle": "The Three Refuges",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-08-27",
                     "revision": "1.0"
@@ -80,7 +82,6 @@
             "type": "chanting",
             "scope": "full",
             "title": "Buddhassa Bhagavato Ovāda",
-            "subtitle": "The Buddha's Admonition",
             "file": "texts/chanting/buddhassa-bhagavato-ovada.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
@@ -89,6 +90,7 @@
             "translations": [
                 {
                     "language": "English",
+                    "subtitle": "The Buddha's Admonition",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-08-28",
                     "revision": "1.0"
@@ -102,7 +104,6 @@
         "paragraph": "11",
         "reference": "DN 16.21",
         "title": "Pacchimabuddhovādapāṭha",
-        "subtitle": "The Buddha's Final Exhortation",
         "file": "texts/chanting/pacchimabuddhovadapatha.txt",
         "source": {
             "name": "Digital Pāḷi Reader",
@@ -111,6 +112,7 @@
         "translations": [
             {
                 "language": "English",
+                "subtitle": "The Buddha's Final Exhortation",
                 "translator": "Sanda-Maria Avram",
                 "date": "2026-08-28",
                 "revision": "1.0"

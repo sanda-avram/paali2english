@@ -228,7 +228,6 @@ This tells the website the text exists. Copy an existing entry and change the va
     "scope": "full",
     "reference": "SN 22.59",
     "title": "Anattalakkhaṇa Sutta",
-    "subtitle": "The Characteristic of Nonself",
     "file": "texts/sutta/anattalakkhana.txt",
     "source": {
         "name": "Digital Pāḷi Reader",
@@ -237,6 +236,7 @@ This tells the website the text exists. Copy an existing entry and change the va
     "translations": [
         {
             "language": "English",
+            "subtitle": "The Characteristic of Nonself",
             "translator": "Your Name",
             "date": "2026-11-30",
             "revision": "1.0"
@@ -249,12 +249,12 @@ For a text with two translations, add a second item to `translations`, in the sa
 
 ```json
     "translations": [
-        { "language": "English", "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" },
-        { "language": "Română",  "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" }
+        { "language": "English", "subtitle": "The Characteristic of Nonself", "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" },
+        { "language": "Română",  "subtitle": "Caracteristica non-sinelui",  "translator": "Your Name", "date": "2026-11-30", "revision": "1.0" }
     ]
 ```
 
-The `language` value is the label readers see next to the checkbox.
+The `language` value is the label readers see next to the checkbox. The `subtitle` is the title translated into that language. It is shown under the title and hidden with that language's checkbox.
 
 The most important fields:
 

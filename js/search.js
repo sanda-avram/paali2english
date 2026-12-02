@@ -89,6 +89,7 @@ function searchableText(text) {
 
         ...textTranslations(text).flatMap(translation => [
             translation.language,
+            translation.subtitle,
             translation.translator,
             translation.date,
             translation.revision
@@ -270,13 +271,15 @@ function createTextEntry(text) {
      * Subtitle.
      */
 
-    if (text.subtitle) {
+    const subtitleText = textSubtitle(text);
+
+    if (subtitleText) {
 
         const subtitle = document.createElement("em");
 
         subtitle.className = "subtitle";
 
-        subtitle.textContent = ', ' + text.subtitle + ', ';
+        subtitle.textContent = ', ' + subtitleText + ', ';
 
         article.appendChild(subtitle);
     }
@@ -501,4 +504,20 @@ function textTranslations(text) {
     }
 
     return text.translation ? [text.translation] : [];
+}
+
+
+
+/*
+ * The subtitle shown in the catalogue: the one of the
+ * first translation that has a subtitle, or the older
+ * top-level "subtitle".
+ */
+
+function textSubtitle(text) {
+
+    const withSubtitle = textTranslations(text)
+        .find(translation => translation.subtitle);
+
+    return withSubtitle ? withSubtitle.subtitle : text.subtitle;
 }

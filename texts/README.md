@@ -30,7 +30,6 @@ Each text is represented by an object in the `texts` array:
     "paragraph": "83",
     "reference": "D II 83",
     "title": "Dhammacakkappavattana Sutta",
-    "subtitle": "The Four Noble Truths",
     "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
     "source": {
         "name": "Digital Pāḷi Reader",
@@ -39,6 +38,7 @@ Each text is represented by an object in the `texts` array:
     "translations": [
         {
             "language": "English",
+            "subtitle": "The Four Noble Truths",
             "translator": "Sanda-Maria Avram",
             "date": "2026-08-27",
             "revision": "1.1"
@@ -117,7 +117,9 @@ The name of the text.
 
 ### `subtitle`
 
-An optional descriptive subtitle.
+Each translation can have its own `subtitle`: the title in that language. It is shown under the title and hidden together with that translation by the language checkboxes. The catalogue shows the subtitle of the first translation.
+
+An older top-level `subtitle` (outside `translations`) still works and is used for the first translation.
 
 For example:
 
@@ -193,6 +195,17 @@ For example:
 ```text
 English
 Romanian
+```
+
+#### `translations[].subtitle`
+
+Optional. The title in this language, shown under the title (see [`subtitle`](#subtitle)).
+
+For example:
+
+```text
+The Characteristic of Nonself
+Caracteristica non-sinelui
 ```
 
 #### `translations[].translator`
