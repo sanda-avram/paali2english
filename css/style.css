@@ -119,3 +119,28 @@ h1 {
     text-decoration: underline;
 }
 
+/*
+ * Title and its translations (subtitles): styled like
+ * the translation lines, close under the title, with
+ * clear space before the language checkboxes.
+ */
+
+#text-header {
+    margin-bottom: 32px;
+}
+
+#text-header h2 {
+    margin-bottom: 0.25em;
+}
+
+#text-header .subtitle {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+#text-header .subtitle + .subtitle {
+    color: #555;
+}
