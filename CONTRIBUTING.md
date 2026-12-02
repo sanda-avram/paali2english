@@ -120,7 +120,7 @@ rūpañ ca h’idaṃ = If form
 
 Write the section number as `1.` (with a dot) and not as a bare `1`. A bare number would be read as a reference to line 1.
 
-**Notes.** Anything after a `;` in the English part is a note for translators. It is saved in the file but **not shown** on the website:
+**Notes.** Anything after a `;` at the end of a line is a note for translators. It is saved in the file but **not shown** on the website:
 
 ```text
 asesa- = complete ; literally: without remainder
@@ -146,6 +146,10 @@ Migadāye. = in the Deer Park = în Parcul Cerbilor
 
 - **Columns:** the text after the 1st `=` is the 1st translation, the text after the 2nd `=` is the 2nd translation, and so on.
 - **Number lines:** the 1st number line gives the order of the 1st translation, the 2nd number line the order of the 2nd translation. The numbers still count the `=` lines (here 1 to 9), and each language can have its own order.
+- **Notes:** put them after a `;` at the end of the line, one per language, also separated by `=`:
+  ```text
+  rūpe: = of form = despre formă = über die Form ; over form = asupra formei = die Form
+  ```
 - **Headings:** write one heading line per language:
   ```text
   [ 1. Rūpa - Form ]
@@ -168,6 +172,7 @@ On the website, every translation appears under the Pāḷi. Hovering highlights
 | `dukkha-` then `-nirodhaṃ` | The two parts are joined into one Pāḷi word: *dukkhanirodhaṃ* |
 | a word in the number line, e.g. `is` | An English word added with no Pāḷi partner |
 | `English ; note` | The note after `;` is not shown |
+| `Pāḷi = en = ro ; note = notă` | One note per language after `;`, not shown |
 | `[ 1. Heading ]` alone in a block | A heading |
 | `Pāḷi = English = Română` | A second translation in the same line |
 | a second line of numbers | The word order of the second translation |

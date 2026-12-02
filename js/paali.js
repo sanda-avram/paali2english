@@ -231,11 +231,11 @@ function processText(text, translations) {
 
         const columns = Math.max(
             0,
-            ...instanceLines.map(line => line.split("=").length - 1)
+            ...instanceLines.map(line => withoutNotes(line).split("=").length - 1)
         );
 
         const vectors = instanceLines.filter(
-            line => !line.includes("=")
+            line => !withoutNotes(line).includes("=")
         ).length;
 
         languageCount = Math.max(languageCount, columns, vectors);
@@ -277,7 +277,7 @@ function processInstance(lines, instanceIndex, languages) {
 
     for (let i = 0; i < lines.length; i++) {
 
-        if (!lines[i].includes("=")) {
+        if (!withoutNotes(lines[i]).includes("=")) {
             vectorIndex = i;
             break;
         }
@@ -316,7 +316,7 @@ function processInstance(lines, instanceIndex, languages) {
 
     for (let k = 0; k < vectorLines.length; k++) {
 
-        if (vectorLines[k].includes("=")) {
+        if (withoutNotes(vectorLines[k]).includes("=")) {
             showError(
                 `Instance ${instanceIndex + 1}: a line with "=" ` +
                 `comes after the vector.`
@@ -325,7 +325,7 @@ function processInstance(lines, instanceIndex, languages) {
         }
 
         const parts = parseVector(
-            vectorLines[k],
+            withoutNotes(vectorLines[k]),
             entries,
             k,
             instanceIndex,
@@ -348,6 +348,29 @@ function processInstance(lines, instanceIndex, languages) {
 }
 
 
+/*
+ * A line without its notes: everything before the first ";".
+ */
+function withoutNotes(line) {
+
+    const semicolon = line.indexOf(";");
+
+    return semicolon === -1 ? line : line.substring(0, semicolon);
+}
+
+
+/*
+ * The notes of a line: everything after the first ";",
+ * or null when the line has no notes.
+ */
+function notesOf(line) {
+
+    const semicolon = line.indexOf(";");
+
+    return semicolon === -1 ? null : line.substring(semicolon + 1);
+}
+
+
 function parseEntries(lines, instanceIndex) {
 
     const entries = [];
@@ -356,42 +379,28 @@ function parseEntries(lines, instanceIndex) {
     lines.forEach((line, index) => {
 
         /*
-         * Pāḷi = first translation = second translation ...
+         * Pāḷi = first translation = second translation ... ; notes
+         *
+         * Everything after the first ";" is notes, one per
+         * language, also separated by "=":
+         *
+         *     rūpe: = of form = despre formă ; over form = asupra formei
+         *
+         * Notes are currently stored but not displayed.
          */
-        const columns = line.split("=");
+        const columns = withoutNotes(line).split("=");
+
+        const notes = notesOf(line);
 
         let paali = columns[0].trim();
 
+        const translations = columns
+            .slice(1)
+            .map(column => column.trim());
 
-        /*
-         * Optional details after ";" in each translation.
-         *
-         * They are currently stored but not displayed.
-         */
-        const translations = [];
-        const details = [];
-
-        for (const column of columns.slice(1)) {
-
-            let translation = column.trim();
-            let detail = "";
-
-            const semicolon = translation.indexOf(";");
-
-            if (semicolon !== -1) {
-
-                detail = translation
-                    .substring(semicolon + 1)
-                    .trim();
-
-                translation = translation
-                    .substring(0, semicolon)
-                    .trim();
-            }
-
-            translations.push(translation);
-            details.push(detail);
-        }
+        const details = notes === null
+            ? []
+            : notes.split("=").map(note => note.trim());
 
 
         /*
