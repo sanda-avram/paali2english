@@ -2,7 +2,7 @@ Evaṃ = Thus = Așa = So
 me = have I = am = habe ich
 sutaṃ, = heard. = auzit. = gehört.
 ekaṃ samayaṃ = At one time = Odată, = Einmal
-Bhagavā = the Blessed One = Cel Binecuvântat = der Erhabene
+Bhagavā = the Sublime One = Cel Sublim = der Erhabene
 Bārāṇasiyaṃ = at Bārāṇasī = la Bārāṇasī, = in Bārāṇasī
 viharati = was dwelling = se afla = weilte
 Isipatane = at Isipatana. = de la Isipatana. = bei Isipatana
@@ -14,7 +14,7 @@ Migadāye. = in the Deer Park = în Parcul Cerbilor = im Hirschpark
 
 Tatra = There, = Acolo, = Dort 
 kho = indeed, = într-adevăr, = nun
-Bhagavā = the Blessed One = Cel Binecuvântat = der Erhabene
+Bhagavā = the Sublime One = Cel Sublim = der Erhabene
 pañca- =  of five = de cinci = der fünf
 -vaggiye = the group = grupului =  an die Gruppe
 bhikkhū = bhikkhus, = călugări, = Bhikkhus
@@ -28,17 +28,17 @@ Bhikkhavo- = “Bhikkhus!” = „Călugări!” = „Bhikkhus!“
 
 Bhadante’ti = “Venerable Sir,” = „Venerabile”, = „Ehrwürdiger Herr“,
 te bhikkhū = those bhikkhus = acei călugări = jene Bhikkhus
-Bhagavato = to the Blessed One. = Celui Binecuvântat. = dem Erhabenen.
+Bhagavato = to the Sublime One. = Celui Binecuvântat. = dem Erhabenen.
 paccassosuṃ. = replied = au răspuns = antworteten
-Bhagavā = The Blessed One = Cel Binecuvântat = Der Erhabene
+Bhagavā = the Sublime One = Cel Sublim = Der Erhabene
 etadavoca: = said this: = a spus următoarele: = sprach Folgendes:
 1 4 2 3 5 6
 1 4 2 3 5 6
 1 4 2 3 5 6
 
-[ 1. Rūpa - Form ]
-[ 1. Rūpa - Formă ]
-[ 1. Rūpa - Form ]
+[ 1. Rūpa - Form (Material form) ]
+[ 1. Rūpa - Formă (Formă materială) ]
+[ 1. Rūpa - Form (Materielle Form) ]
 
 Rūpaṃ = Form, = Forma, = Die Form,
 bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
@@ -52,17 +52,19 @@ abhavissa, = were =  ar fi = wäre,
 1 2 3 4 5 6 7 
 
 
-na = would not = nu ar = nicht
+na = not = nu = nicht
 yidaṃ = then = atunci = dann 
 rūpaṃ = form = forma = die Form
 ābādhāya = to affliction, = la suferință, = zu Leid
-saṃvatteyya, = lead = duce = führen,
-labbhetha = one could exercise control = s-ar putea exercita control = beherrschen,
+saṃvatt- = lead = duce = führen,
+-eyya, = would = ar = würde
+labbh- = possible = posibil, = möglich, ; one could exercise control = s-ar putea exercita control = beherrschen,
+-etha = would be = ar fi = wäre 
 ca = and = și = und 
-rūpe: = over form, = asupra formei, = die Form
-2 3 1 5 4 7 6 8
-2 3 1 5 4 7 6 8
-2 würde 3 1 4 5 7 man könnte 8 6
+rūpe: = with regard to form = în ceea ce privește forma, = in Bezug auf die Form ;over form, = asupra formei, = die Form
+2 3 6 1 5 4 9 it 8 7 10
+2 3 1 6 5 4 9 8 7 10
+2 6 3 1 4 5 9 es 8 7 10
 
 
 Evaṃ = thus, = astfel, = so
@@ -74,7 +76,7 @@ me = my = mea = meine
 rūpaṃ = form = forma = Form
 mā = not = să nu = nicht 
 ahosī’- = be = fie = sein.“
--ti. = so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+-ti. = to say: =să se spună: = zu sagen:  ;so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
 10 ‘May 2 3 4 1 may 6 7 8 9 5 
 10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
 10 „Möge 2 3 1 4 möge 6 7 8 5 9 
@@ -92,10 +94,10 @@ saṃvattati, = leads = duce = führt
 2 1 3 4 5 6 7 9 8
 2 1 3 4 5 6 9 7 8
 
-na = not = nu = micht
+na = not = nu = nicht
 ca = and = și = und
-labbhati = one can = se poate = man kann
-rūpe: = of form: = despre formă: = über die Form
+labbhati = possible, = posibil = möglich,
+rūpe: = with regard to form, = în ceea ce privește forma: = in Bezug auf die Form ;of form: = despre formă: = über die Form
 Evaṃ = thus, = astfel, = so
 me = my = mea = meine
 rūpaṃ = form = forma = Form
@@ -105,243 +107,304 @@ me = my = mea = meine
 rūpaṃ = form = forma = Form
 mā = not = să nu = nicht
 ahosī- = be = fie = sein.“
--’ti. = say = spune = sagen:
-2 3 1 14 4 'May 6 7 8 5 may 10 11 12 13 9
-2 1 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
-2 3 4 1 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
+-’ti. = to say: = să se spună, = zu sagen:
+2 it is 1 3 4 14 'May 6 7 8 5 may 10 11 12 13 9
+2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
 [ 2. Vedanā - Feeling ]
 [ 2. Vedanā – Senzație ]
 [ 2. Vedanā – Empfindung ]
 
-Vedanā = feeling
-bhikkhave = Bhikkhus,
-anattā, = is not-self.
-vedanā ca h’idaṃ = If feeling
-bhikkhave = bhikkhus,
-attā = self, 
-abhavissa, = were
-2 1 3 4 5 7 6
+Vedanā = Feeling, = Senzația, = Die Empfindung,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
+anattā, = is not-self. = nu este sine. = ist nicht Selbst.
+vedanā ca h’idaṃ = If feeling, = Dacă senzația, =  Wenn die Empfindung,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche, 
+attā = self, =  sine, = Selbst
+abhavissa, = were =  ar fi = wäre,
+1 2 3 4 5 7 6 
+1 2 3 4 5 7 6 
+1 2 3 4 5 6 7 
 
-na- = would not 
--yidaṃ = then 
-vedanā = feeling
-ābādhāya = to affliction
-saṃvatteyya, = lead
-labbhetha = it would be possible
-ca = and
-vedanāya: = with regard to feeling, 
-2 3 1 5 4 7 6 8
+na = not = nu = nicht
+yidaṃ = then = atunci = dann 
+vedanā = feeling = senzația = die Empfindung
+ābādhāya = to affliction, = la suferință, = zu Leid
+saṃvatt- = lead = duce = führen,
+-eyya, = would = ar = würde
+labbh- = possible = posibil, = möglich, ; one could exercise control = s-ar putea exercita control = beherrschen,
+-etha = would be = ar fi = wäre 
+ca = and = și = und 
+vedanāya: = with regard to feeling = în ceea ce privește senzația, = in Bezug auf die Empfindung ;over feeling, = asupra senzației, = die Empfindung
+2 3 6 1 5 4 9 it 8 7 10
+2 3 1 6 5 4 9 8 7 10
+2 6 3 1 4 5 9 es 8 7 10
 
-Evaṃ = thus,
-me = ‘May my
-vedanā = feeling
-hotu, = be
-evaṃ = thus.’
-me = may my 
-vedanā = feeling
-mā ahosī’- = not be
--ti. = to say: 
-9 2 3 4 1 6 7 8 5 
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+vedanā = feeling = senzația = Empfindung
+hotu, = be = să fie = sein,
+evaṃ = thus.’ = astfel.” = so 
+me = my = mea = meine
+vedanā = feeling = senzația = Empfindung
+mā = not = să nu = nicht 
+ahosī’- = be = fie = sein.“
+-ti. = to say: =să se spună: = zu sagen:  ;so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+10 ‘May 2 3 4 1 may 6 7 8 9 5 
+10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
+10 „Möge 2 3 1 4 möge 6 7 8 5 9 
 
-Yasmā ca kho = But because
-bhikkhave = bhikkhus,
-vedanā = feeling
-anattā, = is not-self,
-tasmā = therefore
-vedanā = feeling
-ābādhāya = to affliction,
-saṃvattati, = leads
-1 2 3 4 5 6 8 7
+Yasmā = because, = deoarece, = da,
+ca kho = But  = Dar = Aber
+bhikkhave = bhikkhus, = călugări, = ihr Mönche,
+vedanā = feeling = senzația = die Empfindung
+anattā, = is not-self, = nu este sine, = nicht Selbst ist,
+tasmā = therefore = de aceea = deshalb
+vedanā = feeling = senzația = die Empfindung
+ābādhāya = to affliction, = la suferință, = zu Leiden,
+saṃvattati, = leads = duce = führt
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 9 7 8
 
-na = it is not
-ca = and 
-labbhati = possible
-vedanāya: = of feeling:
-Evaṃ = thus,
-me = 'May my
-vedanaṃ = feeling
-hotu, = be
-evaṃ = thus.'
-me = may my
-vedanā = feeling
-mā ahosī- = not be
--’ti. = to say 
-2 1 3 13 4 6 7 8 5 10 11 12 9
+na = not = nu = nicht
+ca = and = și = und
+labbhati = possible, = posibil = möglich,
+vedanāya: = with regard to feeling, = în ceea ce privește senzația: = in Bezug auf die Empfindung ;of feeling: = despre senzație: = über die Empfindung
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+vedanaṃ = feeling = senzația = die Empfindung
+hotu, = be = să fie = sein,
+evaṃ = thus.' = astfel.” = so
+me = my = mea = meine
+vedanā = feeling = senzația = die Empfindung
+mā = not = să nu = nicht
+ahosī- = be = fie = sein.“
+-’ti. = to say: = să se spună, = zu sagen:
+2 it is 1 3 4 14 'May 6 7 8 5 may 10 11 12 13 9
+2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
 [ 3. Saññā - Perception ]
 [ 3. Saññā – Percepție ]
 [ 3. Saññā – Wahrnehmung ]
 
-Saññā = perception
-bhikkhave = Bhikkhus,
-anattā, = is not-self.
-saññā ca h’idaṃ = If perception
-bhikkhave = bhikkhus,
-attā = self,
-abhavissa, = were
-2 1 3 4 5 7 6 
+Saññā = Perception, = Percepția, = Die Wahrnehmung,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
+anattā, = is not-self. = nu este sine. = ist nicht Selbst.
+saññā ca h’idaṃ = If perception, = Dacă percepția, =  Wenn die Wahrnehmung,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche, 
+attā = self, =  sine, = Selbst
+abhavissa, = were =  ar fi = wäre,
+1 2 3 4 5 7 6 
+1 2 3 4 5 7 6 
+1 2 3 4 5 6 7 
 
-na = would not 
-yidaṃ = then 
-saññā = perception
-ābādhāya = to affliction
-saṃvatteyya, = lead
-labbhetha = it would be possible
-ca = and
-saññāya: = with regard to perception, 
-2 3 1 5 4 7 6 8
+na = not = nu = nicht
+yidaṃ = then = atunci = dann 
+saññā = perception = percepția = die Wahrnehmung
+ābādhāya = to affliction, = la suferință, = zu Leid
+saṃvatt- = lead = duce = führen,
+-eyya, = would = ar = würde
+labbh- = possible = posibil, = möglich, ; one could exercise control = s-ar putea exercita control = beherrschen,
+-etha = would be = ar fi = wäre 
+ca = and = și = und 
+saññāya: = with regard to perception = în ceea ce privește percepția, = in Bezug auf die Wahrnehmung ;over perception, = asupra percepției, = die Wahrnehmung
+2 3 6 1 5 4 9 it 8 7 10
+2 3 1 6 5 4 9 8 7 10
+2 6 3 1 4 5 9 es 8 7 10
 
-Evaṃ = thus,
-me = ‘May my
-saññā = perception
-hotu, = be
-evaṃ = thus.’
-me = may my 
-saññā = perception
-mā ahosī’- = not be
--ti. = to say: 
-9 2 3 4 1 6 7 8 5 
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+saññā = perception = percepția = Wahrnehmung 
+hotu, = be = să fie = sein,
+evaṃ = thus.’ = astfel.” = so 
+me = my = mea = meine
+saññā = perception = percepția = Wahrnehmung
+mā = not = să nu = nicht 
+ahosī’- = be = fie = sein.“
+-ti. = to say: =să se spună: = zu sagen:  ;so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+10 ‘May 2 3 4 1 may 6 7 8 9 5 
+10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
+10 „Möge 2 3 1 4 möge 6 7 8 5 9 
 
-Yasmā ca kho = But because
-bhikkhave = bhikkhus,
-saññā = perception
-anattā, = is not-self,
-tasmā = therefore
-saññā = perception
-ābādhāya = to affliction,
-saṃvattati, = leads
-1 2 3 4 5 6 8 7
+Yasmā = because, = deoarece, = da,
+ca kho = But  = Dar = Aber
+bhikkhave = bhikkhus, = călugări, = ihr Mönche,
+saññā = perception = percepția = die Wahrnehmung 
+anattā, = is not-self, = nu este sine, = nicht Selbst ist,
+tasmā = therefore = de aceea = deshalb
+saññā = perception = percepția = die Wahrnehmung 
+ābādhāya = to affliction, = la suferință, = zu Leiden,
+saṃvattati, = leads = duce = führt
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 9 7 8
 
-na = it is not
-ca = and 
-labbhati = possible
-saññāya: = of perception:
-Evaṃ = thus,
-me = 'May my
-saññā = perception
-hotu, = be
-evaṃ = thus.'
-me = may my
-saññā = perception
-mā ahosī- = not be
--’ti. = to say 
-2 1 3 13 4 6 7 8 5 10 11 12 9
+na = not = nu = nicht
+ca = and = și = und
+labbhati = possible, = posibil = möglich,
+saññāya: = with regard to perception, = în ceea ce privește percepția: = in Bezug auf die Wahrnehmung ;of perception: = despre percepție: = über die Wahrnehmung
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+saññā = perception = percepția = Wahrnehmung
+hotu, = be = să fie = sein,
+evaṃ = thus.' = astfel.” = so
+me = my = mea = meine
+saññā = perception = percepția = Wahrnehmung
+mā = not = să nu = nicht
+ahosī- = be = fie = sein.“
+-’ti. = to say: = să se spună, = zu sagen:
+2 it is 1 3 4 14 'May 6 7 8 5 may 10 11 12 13 9
+2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
-[ 4. Saṅkhārā - Formations ]
-[ 4. Saṅkhārā – Formațiuni ]
-[ 4. Saṅkhārā – Bildungen ]
+[ 4. Saṅkhārā - Mental formations ] ;     saṃ- — together, thoroughly +     √kar — to make, do, construct
+[ 4. Saṅkhārā – Formațiuni mentale ]
+[ 4. Saṅkhārā – Geistige Formationen ]
 
-Saṅkhārā = formations
-bhikkhave = Bhikkhus,
-anattā, = is not-self.
-saṅkhārā ca h’idaṃ = If formations
-bhikkhave = bhikkhus,
-attā = self,
-abhavissaṃsu, = were
-2 1 3 4 5 7 6 
+Saṅkhārā = Mental formations, = Formațiunile mentale, = Die geistige Formationen,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
+anattā, = are not-self. = nu sunt sine. = sind nicht Selbst.
+saṅkhārā ca h’idaṃ = If mental formations, = Dacă formațiunile mentale, =  Wenn die geistige Formationen,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche, 
+attā = self, =  sine, = Selbst
+abhavissaṃsu, = were =  ar fi = wäre,
+1 2 3 4 5 7 6 
+1 2 3 4 5 7 6 
+1 2 3 4 5 6 7 
 
-na = would not 
-yidaṃ = then 
-saṅkhārā = formations
-ābādhāya = to affliction
-saṃvatteyyuṃ, = lead
-labbhetha = it would be possible
-ca = and
-saṅkhāresu: = with regard to formations, 
-2 3 1 5 4 7 6 8
+na = not = nu = nicht
+yidaṃ = then = atunci = dann 
+saṅkhārā = mental formations = formațiunile mentale = die geistige Formationen
+ābādhāya = to affliction, = la suferință, = zu Leid
+saṃvatt- = lead = duce = führen,
+-eyyuṃ, = would = ar = würde
+labbh- = possible = posibil, = möglich, ; one could exercise control = s-ar putea exercita control = beherrschen,
+-etha = would be = ar fi = wäre 
+ca = and = și = und 
+saṅkhāresu: = with regard to mental formations = în ceea ce privește formațiunile mentale, = in Bezug auf die geistige Formationen ;over mental formations, = asupra formațiunilor mentale, = die geistige Formationen
+2 3 6 1 5 4 9 it 8 7 10
+2 3 1 6 5 4 9 8 7 10
+2 6 3 1 4 5 9 es 8 7 10
 
-Evaṃ = thus,
-me = ‘May my
-saṅkhārā = formations
-hontu, = be
-evaṃ = thus.’
-me = may my 
-saṅkhārā = formations
-mā ahesun’- = not be
--ti. = to say: 
-9 2 3 4 1 6 7 8 5 
+Evaṃ = thus, = astfel, = so
+me = my = ale mele = meine
+saṅkhārā = mental formations = formațiunile mentale = geistige Formationen 
+hontu, = be = să fie = sein,
+evaṃ = thus.’ = astfel.” = so 
+me = my = ale mele = meine
+saṅkhārā = mental formations = formațiunile mentale = geistige Formationen
+mā = not = să nu = nicht 
+ahesun’- = be = fie = sein.“
+-ti. = to say: =să se spună: = zu sagen:  ;so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+10 ‘May 2 3 4 1 may 6 7 8 9 5 
+10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
+10 „Möge 2 3 1 4 möge 6 7 8 5 9 
 
-Yasmā ca kho = But because
-bhikkhave = bhikkhus,
-saṅkhārā = formations
-anattā, = is not-self,
-tasmā = therefore
-saṅkhārā = formations
-ābādhāya = to affliction,
-saṃvattati, = leads
-1 2 3 4 5 6 8 7
+Yasmā = because, = deoarece, = da,
+ca kho = But  = Dar = Aber
+bhikkhave = bhikkhus, = călugări, = ihr Mönche,
+saṅkhārā = mental formations = formațiunile mentale = die geistige Formationen
+anattā, = are not-self, = nu sunt sine, = nicht Selbst sind,
+tasmā = therefore = de aceea = deshalb
+saṅkhārā = mental formations = formațiunile mentale = die geistige Formationen
+ābādhāya = to affliction, = la suferință, = zu Leiden,
+saṃvattanti, = lead = duc = führen
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 9 7 8
 
-na = it is not
-ca = and 
-labbhati = possible
-saṅkhāresu: = of formations:
-Evaṃ = thus,
-me = 'May my
-saṅkhāra = formations
-hontu, = be
-evaṃ = thus.'
-me = may my
-saṅkhārā = formations
-mā ahesun- = not be
--’ti. = to say 
-2 1 3 13 4 6 7 8 5 10 11 12 9
+na = not = nu = nicht
+ca = and = și = und
+labbhati = possible, = posibil = möglich,
+saṅkhāresu: = with regard to mental formations, = în ceea ce privește formațiunile mentale: = in Bezug auf die geistige Formationen ;of mental formations: = despre formațiunile mentale: = über die geistige Formationen
+Evaṃ = thus, = astfel, = so
+me = my = ale mele = meine
+saṅkhāra = mental formations = formațiunile mentale = geistige Formationen
+hontu, = be = să fie = sein,
+evaṃ = thus.' = astfel.” = so
+me = my = ale mele = meine
+saṅkhārā = mental formations = formațiunile mentale = geistige Formationen
+mā = not = să nu = nicht
+ahesun- = be = fie = sein.“
+-’ti. = to say: = să se spună, = zu sagen:
+2 it is 1 3 4 14 'May 6 7 8 5 may 10 11 12 13 9
+2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
 [ 5. Viññāṇa - Consciousness ]
 [ 5. Viññāṇa – Conștiință ]
 [ 5. Viññāṇa – Bewusstsein ]
 
-Viññāṇaṃ = consciousness
-bhikkhave = Bhikkhus,
-anattā, = is not-self.
-viññāṇañ ca h’idaṃ = If consciousness
-bhikkhave = bhikkhus,
-attā = self,
-abhavissa, = were
-2 1 3 4 5 7 6 
+Viññāṇaṃ = Consciousness, = Conștiința, = Das Bewusstsein,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
+anattā, = is not-self. = nu este sine. = ist nicht Selbst.
+viññāṇañ ca h’idaṃ = If consciousness, = Dacă conștiința, =  Wenn das Bewusstsein,
+bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche, 
+attā = self, =  sine, = Selbst
+abhavissa, = were =  ar fi = wäre,
+1 2 3 4 5 7 6 
+1 2 3 4 5 7 6 
+1 2 3 4 5 6 7 
 
-na = would not 
-yidaṃ = then 
-viññāṇaṃ = consciousness
-ābādhāya = to affliction
-saṃvatteyya, = lead
-labbhetha = it would be possible
-ca = and
-viññāṇe: = with regard to consciousness, 
-2 3 1 5 4 7 6 8
+na = not = nu = nicht
+yidaṃ = then = atunci = dann 
+viññāṇaṃ = consciousness = conștiința = das Bewusstsein
+ābādhāya = to affliction, = la suferință, = zu Leid
+saṃvatt- = lead = duce = führen,
+-eyya, = would = ar = würde
+labbh- = possible = posibil, = möglich, ; one could exercise control = s-ar putea exercita control = beherrschen,
+-etha = would be = ar fi = wäre 
+ca = and = și = und 
+viññāṇe: = with regard to consciousness = în ceea ce privește conștiința, = in Bezug auf das Bewusstsein ;over consciousness, = asupra conștiinței, = das Bewusstsein
+2 3 6 1 5 4 9 it 8 7 10
+2 3 1 6 5 4 9 8 7 10
+2 6 3 1 4 5 9 es 8 7 10
 
-Evaṃ = thus,
-me = ‘May my
-viññāṇaṃ = consciousness
-hotu, = be
-evaṃ = thus.’
-me = may my 
-viññāṇaṃ = consciousness
-mā ahosī’- = not be
--ti. = to say: 
-9 2 3 4 1 6 7 8 5 
+Evaṃ = thus, = astfel, = so
+me = my = mea = mein
+viññāṇaṃ = consciousness = conștiința = Bewusstsein 
+hotu, = be = să fie = sein,
+evaṃ = thus.’ = astfel.” = so 
+me = my = mea = mein
+viññāṇaṃ = consciousness = conștiința = Bewusstsein
+mā = not = să nu = nicht 
+ahosī’- = be = fie = sein.“
+-ti. = to say: =să se spună: = zu sagen:  ;so that one could say: = astfel încât să poată spune: = sodass man sagen könnte:
+10 ‘May 2 3 4 1 may 6 7 8 9 5 
+10 „Fie ca 3 2 4 1 fie ca 7 6 8 9 5 
+10 „Möge 2 3 1 4 möge 6 7 8 5 9 
 
-Yasmā ca kho = But because
-bhikkhave = bhikkhus,
-viññāṇaṃ = consciousness
-anattā, = is not-self,
-tasmā = therefore
-viññāṇaṃ = consciousness
-ābādhāya = to affliction,
-saṃvattati, = leads
-1 2 3 4 5 6 8 7
+Yasmā = because, = deoarece, = da,
+ca kho = But  = Dar = Aber
+bhikkhave = bhikkhus, = călugări, = ihr Mönche,
+viññāṇaṃ = consciousness = conștiința = das Bewusstsein
+anattā, = is not-self, = nu este sine, = nicht Selbst ist,
+tasmā = therefore = de aceea = deshalb
+viññāṇaṃ = consciousness = conștiința = das Bewusstsein
+ābādhāya = to affliction, = la suferință, = zu Leiden,
+saṃvattati, = leads = duce = führt
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 7 9 8
+2 1 3 4 5 6 9 7 8
 
-na = it is not
-ca = and 
-labbhati = possible
-viññāṇe: = of consciousness:
-Evaṃ = thus,
-me = 'May my
-viññāṇaṃ = consciousness
-hotu, = be
-evaṃ = thus.'
-me = may my
-viññāṇaṃ = consciousness
-mā ahosī- = not be
--’ti. = to say 
-2 1 3 13 4 6 7 8 5 10 11 12 9
+
+na = not = nu = nicht
+ca = and = și = und
+labbhati = possible, = posibil = möglich,
+viññāṇe: = with regard to consciousness, = în ceea ce privește conștiința: = in Bezug auf das Bewusstsein ;of consciousness: = despre conștiință: = über das Bewusstsein
+Evaṃ = thus, = astfel, = so
+me = my = mea = meine
+viññāṇaṃ = consciousness = conștiința = Bewusstsein
+hotu, = be = să fie = sein,
+evaṃ = thus.' = astfel.” = so
+me = my = mea = meine
+viññāṇaṃ = consciousness = conștiința = Bewusstsein
+mā = not = să nu = nicht
+ahosī- = be = fie = sein.“
+-’ti. = to say: = să se spună, = zu sagen:
+2 it is 1 3 4 14 'May 6 7 8 5 may 10 11 12 13 9
+2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
+2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
