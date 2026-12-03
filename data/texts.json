@@ -36,26 +36,37 @@
             ]
         },
         {
-            "id": "dhammacakkappavattana-ariya-sacca",
+            "id": "dhammacakkappavattana",
             "type": "sutta",
-            "scope": "fragment",
-            "paragraph": "3",
+            "scope": "full",
             "reference": "SN 56.11",
             "title": "Dhammacakkappavattana Sutta",
-            "fragmentTitle": "Cattāri Ariyasaccāni",
-            "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
+            "file": "texts/sutta/dhammacakkappavattana.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
-                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=s.4.0.0.11.1.0.m&para=3"
+                "url": "https://www.digitalpalireader.online/_dprhtml/index.html?loc=s.4.0.0.11.1.0.m"
             },
             "translations": [
                 {
                     "language": "English",
                     "subtitle": "Setting in Motion the Wheel of the Dhamma",
-                    "fragmentTitle": "The Four Noble Truths",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-08-27",
                     "revision": "1.1"
+                },
+                {
+                    "language": "Română",
+                    "subtitle": "Punerea în mișcare a Roții Dhammei",
+                    "translator": "Sanda-Maria Avram",
+                    "date": "2026-12-02",
+                    "revision": "1.0"
+                },
+                {
+                    "language": "Deutsch",
+                    "subtitle": "Das In-Gang-Setzen des Dhamma-Rades",
+                    "translator": "Sanda-Maria Avram",
+                    "date": "2026-12-02",
+                    "revision": "1.0"
                 }
             ]
         },
