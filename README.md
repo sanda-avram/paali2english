@@ -12,11 +12,11 @@ The English keeps its natural word order, which is often different from the Pā�
 
 | Text | Reference | Type |
 |---|---|---|
-| Anattalakkhaṇa Sutta: The Characteristic of Nonself | SN 22.59 | sutta |
-| Dhammacakkappavattana Sutta: The Four Noble Truths | SN 56.11 | sutta (fragment) |
+| Anattalakkhaṇa Sutta: Discourse on the Characteristic of Non-Self | SN 22.59 | sutta |
+| Dhammacakkappavattana Sutta: Setting in Motion the Wheel of the Dhamma | SN 56.11 | sutta |
 | Tisaraṇa: The Three Refuges | | chanting |
 | Buddhassa Bhagavato Ovāda: The Buddha's Admonition | | chanting |
-| Pacchimabuddhovādapāṭha: The Buddha's Final Exhortation | DN 16.21 | chanting (fragment) |
+| Mahāparinibbāna Sutta — Pacchimabuddhovādapāṭha: The Buddha's Last Exhortation | DN 16.21 | chanting (fragment) |
 
 ## How it works, in one picture
 
