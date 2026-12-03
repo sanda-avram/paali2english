@@ -261,7 +261,11 @@ The most important fields:
 - **`id`** must be unique. Use lowercase letters, numbers, and hyphens. It appears in the web address (`text.html?id=anattalakkhana`).
 - **`file`** must match the path and file name of your `.txt` file **exactly**.
 - **`type`** is `sutta` or `chanting`.
-- **`scope`** is `full` for a complete text, or `fragment` for a part of a text. For a fragment, also add `"paragraph": "3"`.
+- **`scope`** is `full` for a complete text, or `fragment` for a part of a text. For a fragment, also add `"paragraph": "3"`, and give each translation a `fragmentTitle`, the title of the fragment in that language. The `subtitle` stays the title of the whole text:
+  ```json
+  { "language": "English", "subtitle": "Setting in Motion the Wheel of the Dhamma", "fragmentTitle": "The Four Noble Truths", … }
+  ```
+  The website shows them as *Setting in Motion the Wheel of the Dhamma — The Four Noble Truths*.
 
 All the fields are described in [`texts/README.md`](texts/README.md).
 

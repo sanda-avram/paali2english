@@ -47,7 +47,7 @@ function loadTextById(id) {
 function renderText(text) {
 
     document.title =
-        `${text.title} — Pāḷi2English`;
+        `${fullTitle(text)} — Pāḷi2English`;
 
     const header =
         document.getElementById("text-header");
@@ -57,7 +57,7 @@ function renderText(text) {
     const title =
         document.createElement("h2");
 
-    title.textContent = text.title;
+    title.textContent = fullTitle(text);
 
     /*
 
@@ -119,11 +119,20 @@ function renderText(text) {
      *
      * An older top-level "subtitle" is used for the
      * first translation when it has none of its own.
+     *
+     * For a fragment, its own title ("fragmentTitle")
+     * follows the title of the whole text:
+     *
+     *     Setting in Motion the Wheel of the Dhamma — The Four Noble Truths
      */
     getTranslations(text).forEach((translation, k) => {
 
-        const value = translation.subtitle
-            || (k === 0 ? text.subtitle : undefined);
+        const value = [
+            translation.subtitle || (k === 0 ? text.subtitle : undefined),
+            translation.fragmentTitle
+        ]
+            .filter(part => part)
+            .join(" — ");
 
         if (!value) {
             return;
@@ -167,6 +176,20 @@ function renderText(text) {
 
             showError(error.message);
         });
+}
+
+
+/*
+ * The Pāḷi title, followed for a fragment by the
+ * fragment's own Pāḷi name, if it has one:
+ *
+ *     Mahāparinibbāna Sutta — Pacchimabuddhovādapāṭha
+ */
+function fullTitle(text) {
+
+    return [text.title, text.fragmentTitle]
+        .filter(part => part)
+        .join(" — ");
 }
 
 
