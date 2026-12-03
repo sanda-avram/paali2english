@@ -50,7 +50,8 @@
             "translations": [
                 {
                     "language": "English",
-                    "subtitle": "The Four Noble Truths",
+                    "subtitle": "Setting in Motion the Wheel of the Dhamma",
+                    "fragmentTitle": "The Four Noble Truths",
                     "translator": "Sanda-Maria Avram",
                     "date": "2026-08-27",
                     "revision": "1.1"
@@ -103,7 +104,8 @@
         "scope": "fragment",
         "paragraph": "11",
         "reference": "DN 16.21",
-        "title": "Pacchimabuddhovādapāṭha",
+        "title": "Mahāparinibbāna Sutta",
+        "fragmentTitle": "Pacchimabuddhovādapāṭha",
         "file": "texts/chanting/pacchimabuddhovadapatha.txt",
         "source": {
             "name": "Digital Pāḷi Reader",
@@ -112,7 +114,8 @@
         "translations": [
             {
                 "language": "English",
-                "subtitle": "The Buddha's Final Exhortation",
+                "subtitle": "The Great Discourse on the Final Nibbāna",
+                "fragmentTitle": "The Buddha’s Last Exhortation",
                 "translator": "Sanda-Maria Avram",
                 "date": "2026-08-28",
                 "revision": "1.0"

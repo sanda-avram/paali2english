@@ -38,7 +38,8 @@ Each text is represented by an object in the `texts` array:
     "translations": [
         {
             "language": "English",
-            "subtitle": "The Four Noble Truths",
+            "subtitle": "Setting in Motion the Wheel of the Dhamma",
+            "fragmentTitle": "The Four Noble Truths",
             "translator": "Sanda-Maria Avram",
             "date": "2026-08-27",
             "revision": "1.1"
@@ -128,6 +129,17 @@ The Four Noble Truths
 The Three Refuges
 ```
 
+### `fragmentTitle`
+
+Only for fragments that have a Pāḷi name of their own. It is shown after the title:
+
+```json
+"title": "Mahāparinibbāna Sutta",
+"fragmentTitle": "Pacchimabuddhovādapāṭha",
+```
+
+gives *Mahāparinibbāna Sutta — Pacchimabuddhovādapāṭha*. Each translation then has its own `fragmentTitle` too (see below).
+
 ### `file`
 
 The path to the corresponding `.txt` file, relative to the project root.
@@ -207,6 +219,16 @@ For example:
 The Characteristic of Nonself
 Caracteristica non-sinelui
 ```
+
+#### `translations[].fragmentTitle`
+
+Only for fragments. The title of the fragment in this language. The `subtitle` stays the title of the whole text, and the two are shown together:
+
+```text
+Setting in Motion the Wheel of the Dhamma — The Four Noble Truths
+```
+
+The catalogue shows the subtitle after the title, and the fragment title after the word “Fragment”, in the first language.
 
 #### `translations[].translator`
 

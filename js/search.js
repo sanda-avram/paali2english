@@ -83,6 +83,7 @@ function searchableText(text) {
         text.paragraph,
         text.reference,
         text.title,
+        text.fragmentTitle,
         text.subtitle,
 
         text.source?.name,
@@ -90,6 +91,7 @@ function searchableText(text) {
         ...textTranslations(text).flatMap(translation => [
             translation.language,
             translation.subtitle,
+            translation.fragmentTitle,
             translation.translator,
             translation.date,
             translation.revision
@@ -308,10 +310,44 @@ function createTextEntry(text) {
 
         const scope = document.createElement("span");
 
-        scope.textContent =
-            text.scope === "fragment"
-                ? "Fragment"+ ', '
-                : "Full text"+ ', ';
+        if (text.scope === "fragment") {
+
+            /*
+             * A fragment shows its own title, with the
+             * Pāḷi name in bold:
+             * "Fragment: Pacchimabuddhovādapāṭha — The Buddha’s Last Exhortation".
+             */
+            const first = textTranslations(text)[0] || {};
+
+            scope.appendChild(document.createTextNode("Fragment"));
+
+            if (text.fragmentTitle || first.fragmentTitle) {
+                scope.appendChild(document.createTextNode(": "));
+            }
+
+            if (text.fragmentTitle) {
+
+                const paali = document.createElement("strong");
+
+                paali.textContent = text.fragmentTitle;
+
+                scope.appendChild(paali);
+
+                if (first.fragmentTitle) {
+                    scope.appendChild(document.createTextNode(" — "));
+                }
+            }
+
+            if (first.fragmentTitle) {
+                scope.appendChild(document.createTextNode(first.fragmentTitle));
+            }
+
+            scope.appendChild(document.createTextNode(", "));
+
+        } else {
+
+            scope.textContent = "Full text" + ', ';
+        }
 
         information.appendChild(scope);
     }
@@ -510,14 +546,14 @@ function textTranslations(text) {
 
 /*
  * The subtitle shown in the catalogue: the one of the
- * first translation that has a subtitle, or the older
+ * first translation (normally English), or the older
  * top-level "subtitle".
  */
 
 function textSubtitle(text) {
 
-    const withSubtitle = textTranslations(text)
-        .find(translation => translation.subtitle);
+    const first = textTranslations(text)[0] || {};
 
-    return withSubtitle ? withSubtitle.subtitle : text.subtitle;
+    return first.subtitle || text.subtitle;
 }
+
