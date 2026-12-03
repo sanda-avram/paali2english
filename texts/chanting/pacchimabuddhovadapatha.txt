@@ -1,19 +1,124 @@
-atha = then
-kho = indeed,
-bhagavā = the Buddha
-bhikkhū = the monks
-āmantesi = addressed
+atha = Then = Atunci = Dann
+kho = indeed, = într-adevăr, = nun
+bhagavā = the Sublime One = Cel Sublim = der Erhabene
+bhikkhū = the monks. = călugărilor. = die Mönche ;  (accusative)
+āmantesi = addressed = li s-a adresat = sprach
 1 2 3 5 4
+1 2 3 5 4
+1 2 5 3 4 an.
 
-— “handa- = come 
--dāni, = now,
-bhikkhave, = monks, 
-āmantayāmi = I tell
-vo, = you 
-1 2 3 for 4 5
 
-vayadhammā = subject to decay,
-saṅkhārā, = (all) conditioned things 
-appamādena = heedfulness
-sampādetha. = strive on
+— “handa- = — “come = — “așadar = — “nun
+-dāni, = now, = acum, = denn,
+bhikkhave, = monks, = călugărilor, = ihr Mönche, ;  (vocative)
+āmantayāmi = I tell = vă spun = sage ich
+vo, = you: = vouă: = euch: ;  (plural)
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4 5
+
+
+vayadhammā = subject to decay, = supuse degradării, = dem Verfall unterworfen,
+saṅkhārā, = (all) conditioned things = (toate) lucrurile condiționate = (alle) bedingten Dinge ; conditioned formations = formațiuni condiționate = bedingte Formationen
+appamādena = heedfulness. = vigilență. = Achtsamkeit. ; non-negligence. = neglijență. = mit Unermüdlichkeit.
+sampādetha. = strive on = străduiți-vă  = bemüht euch
 2 are 1 4 with 3
+2 sunt 1 4 cu  3
+2 sind 1 4 mit 3
+
+naciraṃ = before long. = în curând. = bald
+tathāgatassa = The Tathāgata’s = a Celui Astfel-Venit = des Tathāgata
+parinibbānaṃ  = final Nibbāna = Nibbāna finală = Das endgültiges Nibbāna
+bhavissati. = will occur = se va întâmpla = eintreten.
+2 3 4 1
+3 2 4 1 
+3 2 wird 1 4
+
+ito = from now, = de acum, = von jetzt an, 
+tiṇṇaṃ = three = a trei = von drei ; (genitive)
+māsānaṃ = months = luni = Monaten ; (genitive)
+accayena = At the end of = După trecerea = Nach dem Ablauf 
+tathāgato = the Tathāgata = Cel Astfel-Venit = der Tathāgata 
+parinibbāyissati”ti. = will attain final Nibbāna”. = va atinge Nibbāna finală”. = das endgültige Nibbāna erreichen”.
+4 2 3 1 5 6
+4 2 3 1 5 6
+4 2 3 1 wird 5 6
+
+idam- = This = Aceasta = Dies 
+-avoca = said. = a spus = sprach 
+bhagavā, = the Sublime One = Cel Sublim. = der Erhabene.
+1 is what 3 2
+1 2 3 
+1 2 3
+
+
+idaṃ = this, = aceasta, = dies 
+vatvāna = Having said = Spunând = gesagt hatte, 
+sugato = the Well-Gone One, = Cel Bine-Plecat, = der Wohlgegangene,
+ath- = then = apoi = dann 
+-āparaṃ = further: = mai departe: = weiter:
+etad- = this = aceasta = dies 
+-avoca = said = a spus = sprach 
+satthā = the Teacher, = Învățătorul, = der Lehrer,
+2 1 3 8 4 7 5 
+2 1 3 8 4 7 5 
+Nachdem 3 8 1 2 7 4 er 5 
+
+“paripakko = reached maturity, = ajuns la maturitate, = ausgereift,
+vayo = lifetime = “Viața = Lebenszeit 
+mayhaṃ, = “My = mea = “Mein 
+parittaṃ = short. = scurtă. = kurz. 
+mama = my = mea = mein 
+jīvitaṃ. = life = viața = Leben
+3 2 has 1 5 6 is 4
+2 3 a 1 6 5 este 4
+3 2 ist 1 5 6 ist 4
+
+pahāya = Leaving  = Lăsându-vă în urmă, = zurücklassend, 
+vo = you all, = pe voi, vouă = Euch ; (plural)
+gamissāmi, = I shall depart. = voi pleca. = werde ich gehen.
+kataṃ = have made = făcut = geschaffen. 
+me = myself = meu = mir 
+saraṇam- = refuge. = refugiu. = Zuflucht ; protection = adăpost = Schutz
+-attano = my own = propriul = selbst
+1 2 3 I 4 5 7 6
+1 3 M-am 4 7 5 6
+2 1 3 Ich habe 5 7 6 4
+
+appamattā = heedful, = vigilenți, = umsichtig, ; diligent, non-negligent = fără neglijență = unermüdlich
+satīmanto, = mindful, = atenți = achtsam 
+susīlā = of good virtue,  = cu o conduită morală bună, = von guter Sittlichkeit, 
+hotha = Be = Fiți = Seid ; imperative
+bhikkhavo. = monks. = călugărilor. = ihr Mönche.
+4 1 2 and 3 5
+4 1 2 și 3 5
+4 1 2 und 3 5
+
+susamāhita- = well composed, = bine stabilite, = gut gesammelten 
+-saṅkappā = intentions = intențiile = Absichten
+sa- = your own = propriilor = euren eigenen
+-cittam- = minds. = minți. = Geist. 
+-anurakkhatha. = guard =  vegheați asupra = bewacht
+With your 2 1 5 3 4
+Cu 2 1 5 3 4
+Mit 1 2 5 3 4
+
+yo = Whoever = Oricine = Wer ; he who = cel care = derjenige, der 
+imasmiṃ = in this = în această = in dieser 
+dhamma- = Teaching = Învățătură = Lehre 
+-vinaye, = Discipline, = Disciplină, = Disziplin 
+appamatto = heedfully = cu vigilență = achtsam 
+vihassati. = dwells = trăiește = verweilt, ; will dwell, will live = va trăi, va rămâne = wird leben, wird verweilen 
+1 6 5 2 3 and 4
+1 6 5 2 3 și 4
+1 5 2 3 und 4 6 
+
+pahāya = having abandoned = abandonând = hinter sich lassend,
+jāti- = birth, = nașterilor, = der Wiedergeburten
+-saṃsāraṃ, = the cycle of = ciclul  = den Kreislauf 
+dukkhass- = of suffering.” = suferinței.” = dem Leiden
+-antaṃ = an end = capăt = ein Ende 
+karissatī”ti = will bring about = va pune = setzen.”
+1 3 2 one 6 5 4
+1 3 2 6 5 4
+3 2 1 wird man 4 5 6
