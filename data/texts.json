@@ -42,6 +42,7 @@
             "paragraph": "3",
             "reference": "SN 56.11",
             "title": "Dhammacakkappavattana Sutta",
+            "fragmentTitle": "Cattāri Ariyasaccāni",
             "file": "texts/sutta/dhammacakkappavattana-ariya-sacca.txt",
             "source": {
                 "name": "Digital Pāḷi Reader",
@@ -115,9 +116,25 @@
             {
                 "language": "English",
                 "subtitle": "The Great Discourse on the Final Nibbāna",
-                "fragmentTitle": "The Buddha’s Last Exhortation",
+                "fragmentTitle": "The Buddha's Last Exhortation",
                 "translator": "Sanda-Maria Avram",
                 "date": "2026-08-28",
+                "revision": "1.0"
+            },
+            {
+                "language": "Română",
+                "subtitle": "Marele Discurs despre Nibbāna Finală",
+                "fragmentTitle": "Ultima Îndrumare a lui Buddha",
+                "translator": "Sanda-Maria Avram",
+                "date": "2026-12-03",
+                "revision": "1.0"
+            },
+            {
+                "language": "Deutsch",
+                "subtitle": "Die große Lehrrede über das endgültige Nibbāna",
+                "fragmentTitle": "Die letzte Unterweisung des Buddha",
+                "translator": "Sanda-Maria Avram",
+                "date": "2026-12-03",
                 "revision": "1.0"
             }
         ]
