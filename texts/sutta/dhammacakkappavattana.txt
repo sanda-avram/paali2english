@@ -241,37 +241,45 @@ Ariya- =  The Noble =  Nobilul = Die edle
 [ 3 4 al 2 1 ]
 [ 3 4 vom 2  1 ]
 
-idaṃ = this,
-kho = indeed
-pana, = And
-bhikkhave, = monks,
-dukkha- = Suffering
--samudayaṃ = the Origin 
-ariya- = The Noble
--saccaṃ = Truth
-3 2 1 4 is 7 8 of 6 of 5
+Idaṃ = this, = acesta, = Dies 
+kho = indeed, = într-adevăr, = tatsächlich ; (emphasis)
+pana = Now = Iar  = nun,  ; (discourse particle) 
+bhikkhave = monks, = călugărilor, = ihr Mönche, 
+dukkha- = Suffering: = Suferinței: = Leidens: 
+--samudayaṃ = the Origin = Originea = Ursprung
+ariya-saccaṃ: = the Noble Truth = Adevărul Nobil = die Edle Wahrheit
+3 1 4 is 7 of 6 of 5
+3 1 4 este 7 despre 6 5
+1 3 4 ist 7 vom 6 des 5
 
-— yāyaṃ = whatever
-taṇhā = craving
-ponobbhavikā =leads to rebirth,
-nandi- = delight
--rāga- = lust
-sahagatā = accompanied by
-1 2 3 6 4 and 5
+yā- = that  = care = das
+-yaṃ = this = această = dieses 
+taṇhā = craving = dorință avidă = Begehren,  
+ponobhavikā = leads to renewed existence, = duce la o nouă existență, = zu einem neuen Dasein führt, 
+nandi- = delight = desfătare = Entzücken 
+--rāga- = lust, = dorință senzuală, = Lust,
+--sahagatā, = accompanied by = însoțită de = begleitet von
+it is 2 3 1 4 7 5 and 6
+este 2 3 1 4 7 5 și 6
+es ist 2 3 1 4 7 5 und 6
 
-tatra- = here
--tatr- = there,
--ābhinandinī, = finding pleasure in
-seyyathidaṃ = that is:
-3 1 and 2 4
+tatra = there,  = acolo, = da  
+tatr- = here  = aici  = hier 
+-ābhinandinī, = seeking delight = căutând desfătare = nach Entzücken suchend,
+seyyathīdaṃ: = that is: = și anume: = nämlich:
+3 2 and 1 4
+3 2 și 1 4
+2 und 1 3 4
 
-— kāma- = sensual pleasures,
--taṇhā, = craving
-bhava- = existence,
--taṇhā, = craving 
-vibhava- = life to end.
--taṇhā. = craving
-2 for 1 4 for 3 6 for 5
+kāma- = sensual pleasure, = plăcere senzuală, = sinnlichem Genuss, 
+--taṇhā = craving for = însetat după = Begehren nach
+bhava- = existence, = existență = Existenz 
+--taṇhā = craving for = însetat după = Begehren nach
+vibhava- = extermination. = exterminare. = Vernichtung. 
+--taṇhā. = craving for = însetat după = Begehren nach
+2 1 4 3 and 6 5 
+2 1 4 3 și 6 5 
+2 1 4 3 und 6 5 
 
 
 [ 3. Dukkha- = Suffering = Suferinței = des Leidens 
@@ -282,27 +290,35 @@ Ariya- =  The Noble =  Nobilul = Die edle
 [ 3 4 al 2 1 ]
 [ 3 4 vom 2  1 ]
 
-idaṃ = this,
-kho = indeed
-pana, = And
-bhikkhave, = monks,
-dukkha- = Suffering
--nirodhaṃ = the Cessation
-ariya- = The Noble
--saccaṃ = Truth
-3 2 1 4 is 7 8 of 6 of 5
+Idaṃ = this, = acesta, = Dies 
+kho = indeed, = într-adevăr, = tatsächlich ; (emphasis)
+pana = Now = Iar  = nun,  ; (discourse particle) 
+bhikkhave = monks, = călugărilor, = ihr Mönche, 
+dukkha- = Suffering: = Suferinței: = des Leidens: 
+--nirodhaṃ = the Cessation = Încetarea = Ende
+ariya-saccaṃ: = the Noble Truth = Adevărul Nobil = die Edle Wahrheit
+3 1 4 is 7 of 6 of 5
+3 1 4 este 7 despre 6 5
+1 3 4 ist 7 vom 6 5
 
- — yo = which
-tassāyeva = of that very
-taṇhāya = craving,
-asesa- = complete ; without remainder
--virāga- = fading away
--nirodho = cessation
-cāgo = relinquishment, ; forsaking
-paṭinissaggo = abandonment,
-mutti = release, ; liberation
-anālayo. = letting go. ;detachment from it
-1 is 4 5 and 6 2 3 7 8 9 10
+yo = that  = ceea ce = das, was 
+tassā = of that = a acelei = dieses 
+yeva = same = chiar = eben 
+taṇhāya = craving, = dorințe avide/însetări, = Begehrens, 
+asesa- = the remainderless = fără rest = restlose 
+--virāga- = fading away = dispariția completă = Verblassen 
+--nirodho = cessation = încetarea = Erlöschen 
+It is 5 6 and 7 2 3 4
+Este 6 și 7 5 2 3 4
+Es ist das 5 6 und 7 3 2 4
+
+cāgo = giving up = abandonarea = das Aufgeben 
+paṭinissaggo = relinquishing = renunțarea = Loslassen 
+mutti = freedom = eliberarea = die Befreiung 
+anālayo. = non-reliance = lipsa dependenței = das Nicht-Angewiesensein
+the 1 and 2 of it, 3 from it, 4 on it. 
+1 și 2 la ea, 3 de ea, și 4 de ea.
+1 und 2 davon, 3 davon, 4 darauf.
 
 
 [ 4. Dukkha- = Suffering = Suferinței = des Leidens 
@@ -315,40 +331,37 @@ Ariya- =  The Noble =  Nobilul = Die edle
 [ 5 6 al 4 3 la 2 1 ]
 [ 5 6 vom 4 der 2 1 3 ]
 
+Idaṃ = this, = acesta, = Dies 
+kho = indeed, = într-adevăr, = tatsächlich ; (emphasis)
+pana = Now = Iar  = nun,  ; (discourse particle) 
+bhikkhave = monks, = călugărilor, = ihr Mönche, 
+dukkha- = Suffering: = Suferinței: = des Leidens: 
+-nirodha- = the Cessation = Încetarea = zur Beendigung ; Aufhören
+-gāminī  = Leading to = care duce = führt
+Paṭipadā = the Path = Căii = Pfad,
+ariya-saccaṃ: = the Noble Truth = Adevărul Nobil = die Edle Wahrheit
+3 1 4 is 9 of 8 7 6 of 5
+3 1 4 este 9 al 8 7 la 6 5
+1 3 4 ist 9 vom 8 der 7 6 5
 
-idaṃ = this,
-kho = indeed
-pana, = And
-bhikkhave, = monks,
-dukkha- =  Suffering
--nirodha- = the Cessation
--gāminī = the Path Leading to
-ariya- = The Noble
--saccaṃ = Truth
-3 2 1 4 is 8 9 of 7 6 of 5
+Ayam = This = Aceasta = dieser ; nominative masculine singular demonstrative pronoun
+eva = indeed, = tocmai, = Genau ; emphatic particle, meaning precisely, exactly, or just.
+ariyo = the Noble = Nobila = Edle ; nominative masculine singular of ariya (noble).
+aṭṭhaṅgiko = Eightfold = cu Opt Factori, = Achtgliedrige ; nominative masculine singular compound: aṭṭha (eight) + aṅga (factor, limb) + adjectival suffix -ika.
+maggo, = Path, = Cale = Pfad, ; nominative masculine singular of magga (path).
+seyyathīdaṃ: = that is: = și anume: = nämlich: ; idiomatic expression introducing an enumeration: namely, as follows.
+1 is, 2 3 4 5 6
+1 este, 2 3 5 4 6
+2 1 3 4 5 6
 
-— ayameva = this very
-ariyo = noble
-aṭṭhaṅgiko = eightfold
-maggo, = path,
-seyyathidaṃ  = that is:
-1 2 3 4 5
-
-— sammā- = right
--diṭṭhi, = view,
-sammā- = right
--saṅkappo, = intention,
-sammā- = right
--vācā, = speech,
-sammā- = right
--kammanto, = action,
-sammā- = right
--ājīvo, = livelihood,
-sammā- =right 
--vāyāmo, = effort,
-sammā- = right
--sati, = mindfulness,
-sammā- = right
--samādhi. = concentration.
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
-
+sammādiṭṭhi, = right view, = vedere corectă,  = rechte Ansicht, 
+sammā-saṅkappo, = right intention, = intenție corectă,  = rechte Absicht, 
+sammā-vācā, = right speech, = vorbire corectă,  = rechte Rede, 
+sammā-kammanto, = right action, = acțiune corectă,  = rechtes Handeln, 
+sammā-ājīvo, = right livelihood, = mijloace de trai corecte,  = rechter Lebenserwerb, 
+sammā-vāyāmo, = right effort, = efort corect,  = rechte Anstrengung, 
+sammā-sati, = right mindfulness, = atenție conștientă corectă,  = rechte Achtsamkeit, 
+sammā-samādhi. = right concentration. = concentrare corectă. = rechte Sammlung.
+1 2 3 4 5 6 7 8 
+1 2 3 4 5 6 7 8 
+1 2 3 4 5 6 7 8 
