@@ -126,6 +126,16 @@ Write the section number as `1.` (with a dot) and not as a bare `1`. A bare numb
 asesa- = complete ; literally: without remainder
 ```
 
+**Notes for readers.** Start the note with `;^` and readers see it: the Pāḷi word gets a dotted underline, and the note opens in a box when they hover over the word (or tap it on a phone):
+
+```text
+kallaṃ = correct ;^ suitable, proper, appropriate
+```
+
+You can keep a private note and a reader's note on the same line: `; my private note ;^ note for readers`.
+
+**Grey words.** A Pāḷi word that no number line uses, such as an emphatic particle (*kho*, *vā*, *pi*), is shown in grey. Nothing to write: leave its number out of the number lines.
+
 ### Step 6 (optional): Add a second translation
 
 A text can have more than one translation, for example English **and** Romanian. On each line, add another `=` and the second translation. Below the English number line, add a second number line for the second language:
@@ -150,6 +160,18 @@ Migadāye. = in the Deer Park = în Parcul Cerbilor
   ```text
   rūpe: = of form = despre formă = über die Form ; over form = asupra formei = die Form
   ```
+  A reader's note (`;^`) can have:
+
+  | After `;^` | Shown as |
+  |---|---|
+  | one text, no `=` | the same note for all languages |
+  | one part per language | one note per language |
+  | one part more than languages | the first part for all languages, then one per language |
+
+  ```text
+  anattā, = is not-self. = nu este sine. = ist nicht Selbst. ;^ an + attā = not-self = non-sine = Nicht-Selbst
+  ```
+  Hovering the Pāḷi word shows the notes of every ticked language; hovering a translated word shows only that language's note.
 - **Headings:** write one heading line per language:
   ```text
   [ 1. Rūpa - Form ]
@@ -173,9 +195,31 @@ On the website, every translation appears under the Pāḷi. Hovering highlights
 | a word in the number line, e.g. `is` | An English word added with no Pāḷi partner |
 | `English ; note` | The note after `;` is not shown |
 | `Pāḷi = en = ro ; note = notă` | One note per language after `;`, not shown |
+| `Pāḷi = English ;^ note` | A note readers see in a box on the word |
+| a number left out of every number line | The Pāḷi word is shown in grey (e.g. an emphatic particle) |
+| `texts/glossary.txt` | Notes for words that come back in every text (see below) |
 | `[ 1. Heading ]` alone in a block | A heading |
 | `Pāḷi = English = Română` | A second translation in the same line |
 | a second line of numbers | The word order of the second translation |
+
+### Shared notes: `texts/glossary.txt`
+
+Words like *kho*, *pana* or *iti* come back in every text. Instead of writing the same note on every line, write it once in `texts/glossary.txt`:
+
+```text
+languages = English = Română = Deutsch
+
+kho ;^ emphatic particle = particulă de întărire = Betonungspartikel
+pana, pan ;^ "but, now" = „iar, însă” = „aber, nun“
+iti, ti ;^ iti = marks the end of a quotation = marchează sfârșitul unui citat = schließt ein Zitat ab
+```
+
+- Before `;^`: the forms of the word, separated by commas. Capital letters, hyphens, quotes and punctuation are ignored, so `pana, pan` also finds `Pana,`, `pan-` and `-pana`.
+- After `;^`: the note, as in the texts. The `languages` line gives the order of the languages; a text shows the notes in the languages it has.
+- A word's own `;^` note in a text wins over the glossary.
+- A line with several Pāḷi words gets the note of the whole line or, if there is none, of its first word: `saññā ca h’idaṃ` gets the note for *saññā*.
+
+**When a note is shown.** On a grey word, every time: these are the words readers wonder about. On a translated word, only the first time the same note comes up in a text, so a repeated passage is not full of underlines.
 
 ---
 

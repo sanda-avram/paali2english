@@ -1,6 +1,13 @@
 const container = document.getElementById("paali-text");
     container.textContent='';
 
+// The languages of the text being shown, and the shared glossary.
+let textLanguages = [];
+let textGlossary = null;
+
+// Notes already shown once in this text (see createInstance).
+const shownNotes = new Set();
+
 const params = new URLSearchParams(window.location.search);
 
 const textId = params.get("id");
@@ -149,9 +156,10 @@ function renderText(text) {
     });
 
     /*
-     * Load the text file.
+     * Load the text file, and the shared glossary
+     * (texts/glossary.txt) if there is one.
      */
-    fetch(text.file)
+    const textFile = fetch(text.file)
         .then(response => {
 
             if (!response.ok) {
@@ -161,14 +169,24 @@ function renderText(text) {
             }
 
             return response.text();
-        })
-        .then(content => {
+        });
+
+    const glossaryFile = fetch("texts/glossary.txt", { cache: "no-cache" })
+        .then(response => response.ok ? response.text() : "")
+        .catch(() => "");
+
+    Promise.all([textFile, glossaryFile])
+        .then(([content, glossaryContent]) => {
 
             /*
              * This is where our existing
              * Pāḷi text parser/rendering starts.
              */
-            processText(content, getTranslations(text));
+            processText(
+                content,
+                getTranslations(text),
+                parseGlossary(glossaryContent)
+            );
         })
         .catch(error => {
 
@@ -219,7 +237,7 @@ function getTranslations(text) {
 }
 
 
-function processText(text, translations) {
+function processText(text, translations, glossary) {
 
     // Normalize line endings.
     const lines = text.replace(/\r/g, "").split("\n");
@@ -284,6 +302,10 @@ function processText(text, translations) {
     }
 
 
+    textLanguages = languages;
+
+    textGlossary = glossary || null;
+
     // Process every instance.
     instances.forEach((instanceLines, instanceIndex) => {
         processInstance(instanceLines, instanceIndex, languages);
@@ -332,7 +354,8 @@ function processInstance(lines, instanceIndex, languages) {
 
     const entries = parseEntries(
         correspondenceLines,
-        instanceIndex
+        instanceIndex,
+        languages.length
     );
 
     if (!entries) {
@@ -405,7 +428,200 @@ function notesOf(line) {
 }
 
 
-function parseEntries(lines, instanceIndex) {
+/*
+ * The part of a line's notes that readers see:
+ * everything after "^" when the notes start with it
+ * (";^ …"), or after ";^" further on (";private ;^ …").
+ * null when there is none.
+ */
+function visibleNoteOf(notes) {
+
+    if (notes === null) {
+        return null;
+    }
+
+    if (notes.trimStart().startsWith("^")) {
+        return notes.trimStart().substring(1);
+    }
+
+    const marker = notes.indexOf(";^");
+
+    return marker === -1 ? null : notes.substring(marker + 2);
+}
+
+
+/*
+ * Split a visible note into its parts, like the columns
+ * of a line ("=" between the parts), for a text with
+ * languageCount languages:
+ *
+ *     one part                → the same note for every language
+ *     one part per language   → one note per language
+ *     one part more           → the 1st for every language,
+ *                               then one per language
+ *
+ * Returns { general, languages: [...] } or null.
+ */
+function parseNote(noteText, languageCount) {
+
+    if (noteText === null || noteText.trim() === "") {
+        return null;
+    }
+
+    const parts = noteText.split("=").map(part => part.trim());
+
+    let general = null;
+    let perLanguage = [];
+
+    if (parts.length === 1) {
+        general = parts[0];
+    } else if (parts.length > languageCount) {
+        general = parts[0];
+        perLanguage = parts.slice(1);
+    } else {
+        perLanguage = parts;
+    }
+
+    const note = {
+        general: general || null,
+        languages: perLanguage.map(part => part || null)
+    };
+
+    return noteHasText(note) ? note : null;
+}
+
+
+function noteHasText(note) {
+
+    return Boolean(note) &&
+        (Boolean(note.general) || note.languages.some(text => text));
+}
+
+
+/*
+ * A Pāḷi word reduced to its letters, so that "Pana,",
+ * "pan-" and "-’ti." compare as "pana", "pan" and "ti".
+ */
+function normalizeWord(word) {
+
+    return String(word)
+        .normalize("NFC")
+        .toLowerCase()
+        .replace(/[^\p{L}\p{M}]/gu, "");
+}
+
+
+/*
+ * The shared glossary (texts/glossary.txt): notes for
+ * words that come back often, in every text.
+ *
+ *     # a comment
+ *     languages = English = Română = Deutsch
+ *     pana, pan ;^ (particle) = but, now = iar, însă = aber, nun
+ *
+ * Before ";" the forms of the word, separated by commas;
+ * after it the note, in the format of the notes in the
+ * texts, with the languages in the order given by the
+ * "languages" line.
+ *
+ * Returns { languages: [...], notes: Map(form → note text) }.
+ */
+function parseGlossary(content) {
+
+    const glossary = {
+        languages: [],
+        notes: new Map()
+    };
+
+    String(content || "")
+        .replace(/\r/g, "")
+        .split("\n")
+        .forEach(rawLine => {
+
+            const line = rawLine.trim();
+
+            if (line === "" || line.startsWith("#")) {
+                return;
+            }
+
+            if (/^languages\s*=/i.test(line)) {
+
+                glossary.languages = line
+                    .split("=")
+                    .slice(1)
+                    .map(language => language.trim());
+
+                return;
+            }
+
+            const semicolon = line.indexOf(";");
+
+            if (semicolon === -1) {
+                return;
+            }
+
+            const noteText = line
+                .substring(semicolon + 1)
+                .replace(/^\s*\^/, "");
+
+            line
+                .substring(0, semicolon)
+                .split(",")
+                .map(normalizeWord)
+                .filter(form => form !== "")
+                .forEach(form => glossary.notes.set(form, noteText));
+        });
+
+    return glossary;
+}
+
+
+/*
+ * The glossary's note for a Pāḷi word, with its
+ * languages put in the order of this text's languages.
+ */
+function glossaryNote(paali) {
+
+    if (!textGlossary) {
+        return null;
+    }
+
+    /*
+     * The whole line ("kho"), or else its first word
+     * ("saññā ca h’idaṃ" → saññā, "ca pana" → ca).
+     */
+    const candidates = [paali, paali.trim().split(/\s+/)[0]].map(normalizeWord);
+
+    const form = candidates.find(candidate => textGlossary.notes.has(candidate));
+
+    if (form === undefined) {
+        return null;
+    }
+
+    const noteText = textGlossary.notes.get(form);
+
+    const glossaryLanguages = textGlossary.languages;
+
+    const note = parseNote(noteText, glossaryLanguages.length);
+
+    if (!note) {
+        return null;
+    }
+
+    return {
+        key: "glossary:" + noteText,
+        general: note.general,
+        languages: textLanguages.map(language => {
+
+            const index = glossaryLanguages.indexOf(language);
+
+            return index === -1 ? null : (note.languages[index] || null);
+        })
+    };
+}
+
+
+function parseEntries(lines, instanceIndex, languageCount) {
 
     const entries = [];
 
@@ -415,16 +631,14 @@ function parseEntries(lines, instanceIndex) {
         /*
          * Pāḷi = first translation = second translation ... ; notes
          *
-         * Everything after the first ";" is notes, one per
-         * language, also separated by "=":
+         * Everything after the first ";" is notes. They are
+         * private (not shown), except a note that starts
+         * with "^", which readers see in a box on the word:
          *
-         *     rūpe: = of form = despre formă ; over form = asupra formei
-         *
-         * Notes are currently stored but not displayed.
+         *     kallaṃ = correct = corect ;^ proper = potrivit
+         *     kallaṃ = correct = corect ; private ;^ proper = potrivit
          */
         const columns = withoutNotes(line).split("=");
-
-        const notes = notesOf(line);
 
         let paali = columns[0].trim();
 
@@ -432,9 +646,18 @@ function parseEntries(lines, instanceIndex) {
             .slice(1)
             .map(column => column.trim());
 
-        const details = notes === null
-            ? []
-            : notes.split("=").map(note => note.trim());
+        /*
+         * The word's own note wins over the glossary's.
+         */
+        const ownNoteText = visibleNoteOf(notesOf(line));
+
+        const ownNote = parseNote(ownNoteText, languageCount);
+
+        if (ownNote) {
+            ownNote.key = "own:" + normalizeWord(paali) + ":" + ownNoteText.trim();
+        }
+
+        const note = ownNote || glossaryNote(paali);
 
 
         /*
@@ -455,7 +678,7 @@ function parseEntries(lines, instanceIndex) {
             number: index + 1,
             paali: paali,
             translations: translations,
-            details: details,
+            note: note,
             startsWithHyphen: startsWithHyphen,
             endsWithHyphen: endsWithHyphen
         });
@@ -577,6 +800,34 @@ function createInstance(entries, translationParts, instanceIndex) {
 
             addHoverEvents(span);
 
+            /*
+             * A word that no number line uses (an emphatic
+             * particle such as kho, vā, pi) is shown lighter.
+             * Headings have no number lines, so nothing there.
+             */
+            const used = translationParts.some(parts =>
+                parts.some(part => part.type === "entry" && part.id === entry.id)
+            );
+
+            const grey = !used && translationParts.length > 0;
+
+            if (grey) {
+                span.classList.add("untranslated");
+            }
+
+            /*
+             * A note on a grey word is shown every time; on a
+             * translated word only the first time the same
+             * note comes up in the text.
+             */
+            entry.noteShown = Boolean(entry.note) &&
+                (grey || !shownNotes.has(entry.note.key));
+
+            if (entry.noteShown) {
+                shownNotes.add(entry.note.key);
+                addNote(span, entry.note, null);
+            }
+
             paaliLine.appendChild(span);
 
 
@@ -642,6 +893,17 @@ function createInstance(entries, translationParts, instanceIndex) {
                 span.textContent = part.text;
 
                 addHoverEvents(span);
+
+                /*
+                 * A translated word shows the note in its
+                 * own language only (and the note for all).
+                 */
+                const entry = entries.find(item => item.id === part.id);
+
+                if (entry && entry.noteShown &&
+                    (entry.note.general || entry.note.languages[languageIndex])) {
+                    addNote(span, entry.note, languageIndex);
+                }
 
                 translationLine.appendChild(span);
 
@@ -775,6 +1037,183 @@ function addHoverEvents(span) {
             });
     });
 }
+
+
+/*
+ * =====================================
+ * NOTE BOX
+ * =====================================
+ *
+ * A word with a note opens a box under it: on hover,
+ * on keyboard focus, or on a tap (phones). A tap or a
+ * click keeps it open until the reader taps elsewhere.
+ *
+ * On a Pāḷi word (languageIndex null) the box shows the
+ * note for every language that is ticked; on a translated
+ * word, only the note in that word's language.
+ */
+let noteBox = null;
+let noteOwner = null;
+let notePinned = false;
+
+
+function addNote(span, note, languageIndex) {
+
+    span.classList.add(languageIndex === null ? "has-note" : "has-note-quiet");
+
+    if (languageIndex === null) {
+        span.tabIndex = 0;
+    }
+
+    span.addEventListener("mouseenter", () => {
+        if (!notePinned) {
+            showNote(span, note, languageIndex);
+        }
+    });
+
+    span.addEventListener("mouseleave", () => {
+        if (!notePinned) {
+            hideNote();
+        }
+    });
+
+    span.addEventListener("focus", () => showNote(span, note, languageIndex));
+
+    span.addEventListener("blur", () => {
+        if (!notePinned) {
+            hideNote();
+        }
+    });
+
+    span.addEventListener("click", event => {
+
+        event.stopPropagation();
+
+        if (notePinned && noteOwner === span) {
+            hideNote();
+            return;
+        }
+
+        showNote(span, note, languageIndex);
+        notePinned = true;
+    });
+}
+
+
+function languageShown(languageIndex) {
+
+    return !document.body.classList.contains(`hide-lang-${languageIndex}`);
+}
+
+
+function showNote(span, note, languageIndex) {
+
+    const items = [];
+
+    if (note.general) {
+        items.push({ label: null, text: note.general });
+    }
+
+    if (languageIndex === null) {
+
+        const shown = note.languages
+            .map((text, k) => ({ text: text, k: k }))
+            .filter(item => item.text && languageShown(item.k));
+
+        shown.forEach(item => {
+            items.push({
+                label: shown.length > 1 ? textLanguages[item.k] : null,
+                text: item.text
+            });
+        });
+
+    } else if (note.languages[languageIndex]) {
+
+        items.push({ label: null, text: note.languages[languageIndex] });
+    }
+
+    if (items.length === 0) {
+        hideNote();
+        return;
+    }
+
+
+    if (!noteBox) {
+        noteBox = document.createElement("div");
+        noteBox.className = "note-box";
+        noteBox.setAttribute("role", "tooltip");
+        document.body.appendChild(noteBox);
+    }
+
+    noteBox.innerHTML = "";
+
+    items.forEach(item => {
+
+        const row = document.createElement("div");
+
+        row.className = "note-item";
+
+        if (item.label) {
+
+            const label = document.createElement("span");
+
+            label.className = "note-label";
+            label.textContent = item.label;
+
+            row.appendChild(label);
+        }
+
+        row.appendChild(document.createTextNode(item.text));
+
+        noteBox.appendChild(row);
+    });
+
+
+    /*
+     * Under the word, kept inside the window.
+     */
+    noteBox.style.display = "block";
+    noteBox.style.left = "0px";
+
+    const rect = span.getBoundingClientRect();
+    const width = noteBox.offsetWidth;
+    const pageWidth = document.documentElement.clientWidth;
+
+    const left = Math.max(
+        8,
+        Math.min(rect.left, pageWidth - width - 8)
+    );
+
+    noteBox.style.left = (left + window.scrollX) + "px";
+    noteBox.style.top = (rect.bottom + window.scrollY + 6) + "px";
+
+    noteOwner = span;
+    notePinned = false;
+}
+
+
+function hideNote() {
+
+    if (noteBox) {
+        noteBox.style.display = "none";
+    }
+
+    noteOwner = null;
+    notePinned = false;
+}
+
+
+document.addEventListener("click", () => {
+    if (notePinned) {
+        hideNote();
+    }
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        hideNote();
+    }
+});
 
 
 function showError(message) {

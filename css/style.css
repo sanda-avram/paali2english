@@ -144,3 +144,58 @@ h1 {
 #text-header .subtitle + .subtitle {
     color: #555;
 }
+
+/*
+ * Notes: a Pāḷi word with a note is underlined with dots;
+ * the note opens in a box under the word.
+ */
+
+.has-note {
+    text-decoration: underline dotted #888;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+    cursor: help;
+}
+
+.has-note:focus {
+    outline: none;
+    background-color: #fff2a8;
+    border-radius: 3px;
+}
+
+.has-note-quiet {
+    cursor: help;
+}
+
+.note-box {
+    display: none;
+    position: absolute;
+    z-index: 10;
+    max-width: min(380px, calc(100vw - 32px));
+    padding: 10px 14px;
+    background: #fffdf3;
+    border: 1px solid #d8d2b8;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #222;
+}
+
+.note-item + .note-item {
+    margin-top: 6px;
+}
+
+.note-label {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #777;
+}
+
+/* A Pāḷi word that no translation uses (e.g. an emphatic particle) */
+
+.untranslated {
+    color: #8a8a8a;
+}

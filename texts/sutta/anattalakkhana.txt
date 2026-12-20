@@ -186,9 +186,9 @@ ahosī- = be = fie = sein.“
 2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
 2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
-[ 3. Saññā - Perception ]
-[ 3. Saññā – Percepție ]
-[ 3. Saññā – Wahrnehmung ]
+[ 3. Saññā - Perception (Recognition) ]
+[ 3. Saññā – Percepție (Recunoaștere) ]
+[ 3. Saññā – Wahrnehmung (Wiedererkennen) ]
 
 Saññā = Perception, = Percepția, = Die Wahrnehmung,
 bhikkhave = bhikkhus, = bhikkhuși, = ihr Mönche,
@@ -409,7 +409,7 @@ ahosī- = be = fie = sein.“
 2 1 este 3 14 4 „Fie ca 7 6 8 5 fie ca 11 10 12 13 9
 2 es ist 1 3 4 14 „Möge 6 7 5 8 möge 10 11 12 9 13 
 
-Taṃ = that = aceasta = das
+Taṃ = that = aceasta = das ;^ taṃ kiṃ maññatha = "what do you think of that?": taṃ only opens the question = „ce credeți despre aceasta?”: taṃ doar deschide întrebarea = „was meint ihr dazu?“: taṃ leitet nur die Frage ein
 kiṃ = “What = “Ce = “Was
 maññatha = do you think, = credeți, = meint ihr,
 bhikkhave, = monks? = călugărilor? = ihr Mönche?
@@ -430,7 +430,7 @@ pan- = “Now, = “Iar = nun ; (discourse particle)
 -āniccaṃ, = impermanent = impermanent = unbeständig
 dukkhaṃ = suffering  = suferință = leidvoll 
 vā = or = sau = oder
-taṃ = that = acel lucru = das
+taṃ = that = acel lucru = das ;^ yaṃ … taṃ = "what … that": taṃ takes up the yaṃ at the start: "what is impermanent, is that suffering or happiness?" = „ceea ce … aceea”: taṃ reia pe yaṃ de la început: „ceea ce este impermanent, este aceea suferință sau fericire?” = „was … das“: taṃ nimmt das yaṃ vom Anfang wieder auf: „was unbeständig ist, ist das leidvoll oder angenehm?“
 sukhaṃ = happiness? = fericire? = angenehm?
 vā’- = or = sau = oder
 -ti. =” =” =” ; (iti) = quotation marker = marcator al citatului = Zitatpartikel
@@ -446,7 +446,7 @@ pan- = “Now, = “Iar = nun
 dukkhaṃ = suffering = suferință = leidvoll
 vipariṇāma- = of changing = schimbării = von veränderlicher 
 --dhammaṃ = of the nature = supus = Natur
-kallaṃ = correct = corect = richtig, ; suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
+kallaṃ = correct = corect = richtig, ;^ suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
 nu = indeed = oare = etwa? ;  (interrogative particle)
 taṃ = that = acel lucru = das, 
 samanupassituṃ: = to consider = să considerăm = betrachten:
@@ -471,7 +471,7 @@ Bhante. = Venerable Sir.” = Venerabile.” = Ehrwürdiger.”
 1 este 2 3 5 4 6 este 8 7 9 10 11 13
 1 gehört 2 3 5 4 6 ist 7 8 9 10 11 13
 
-Taṃ = that = aceasta = das
+Taṃ = that = aceasta = das ;^ taṃ kiṃ maññatha = "what do you think of that?": taṃ only opens the question = „ce credeți despre aceasta?”: taṃ doar deschide întrebarea = „was meint ihr dazu?“: taṃ leitet nur die Frage ein
 kiṃ = “What = “Ce = “Was
 maññatha = do you think, = credeți, = meint ihr,
 bhikkhave, = monks? = călugărilor? = ihr Mönche?
@@ -492,7 +492,7 @@ pan- = “Now, = “Iar = nun ; (discourse particle)
 -āniccaṃ, = impermanent = impermanent = unbeständig
 dukkhaṃ = suffering  = suferință = leidvoll 
 vā = or = sau = oder
-taṃ = that = acel lucru = das
+taṃ = that = acel lucru = das ;^ yaṃ … taṃ = "what … that": taṃ takes up the yaṃ at the start: "what is impermanent, is that suffering or happiness?" = „ceea ce … aceea”: taṃ reia pe yaṃ de la început: „ceea ce este impermanent, este aceea suferință sau fericire?” = „was … das“: taṃ nimmt das yaṃ vom Anfang wieder auf: „was unbeständig ist, ist das leidvoll oder angenehm?“
 sukhaṃ = happiness? = fericire? = angenehm?
 vā’- = or = sau = oder
 -ti. =” =” =” ; (iti) = quotation marker = marcator al citatului = Zitatpartikel
@@ -508,7 +508,7 @@ pan- = “Now, = “Iar = nun
 dukkhaṃ = suffering = suferință = leidvoll
 vipariṇāma- = of changing = schimbării = von veränderlicher 
 --dhammaṃ = of the nature = supus = Natur
-kallaṃ = correct = corect = richtig, ; suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
+kallaṃ = correct = corect = richtig, ;^ suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
 nu = indeed = oare = etwa? ;  (interrogative particle)
 taṃ = that = acel lucru = das, 
 samanupassituṃ: = to consider = să considerăm = betrachten:
@@ -533,7 +533,7 @@ Bhante. = Venerable Sir.” = Venerabile.” = Ehrwürdiger.”
 1 este 2 3 5 4 6 este 8 7 9 10 11 13
 1 gehört 2 3 5 4 6 ist 7 8 9 10 11 13
 
-Taṃ = that = aceasta = das
+Taṃ = that = aceasta = das ;^ taṃ kiṃ maññatha = "what do you think of that?": taṃ only opens the question = „ce credeți despre aceasta?”: taṃ doar deschide întrebarea = „was meint ihr dazu?“: taṃ leitet nur die Frage ein
 kiṃ = “What = “Ce = “Was
 maññatha = do you think, = credeți, = meint ihr,
 bhikkhave, = monks? = călugărilor? = ihr Mönche?
@@ -554,7 +554,7 @@ pan- = “Now, = “Iar = nun ; (discourse particle)
 -āniccaṃ, = impermanent = impermanent = unbeständig
 dukkhaṃ = suffering  = suferință = leidvoll 
 vā = or = sau = oder
-taṃ = that = acel lucru = das
+taṃ = that = acel lucru = das ;^ yaṃ … taṃ = "what … that": taṃ takes up the yaṃ at the start: "what is impermanent, is that suffering or happiness?" = „ceea ce … aceea”: taṃ reia pe yaṃ de la început: „ceea ce este impermanent, este aceea suferință sau fericire?” = „was … das“: taṃ nimmt das yaṃ vom Anfang wieder auf: „was unbeständig ist, ist das leidvoll oder angenehm?“
 sukhaṃ = happiness? = fericire? = angenehm?
 vā’- = or = sau = oder
 -ti. =” =” =” ; (iti) = quotation marker = marcator al citatului = Zitatpartikel
@@ -570,7 +570,7 @@ pan- = “Now, = “Iar = nun
 dukkhaṃ = suffering = suferință = leidvoll
 vipariṇāma- = of changing = schimbării = von veränderlicher 
 --dhammaṃ = of the nature = supus = Natur
-kallaṃ = correct = corect = richtig, ; suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
+kallaṃ = correct = corect = richtig, ;^ suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
 nu = indeed = oare = etwa? ;  (interrogative particle)
 taṃ = that = acel lucru = das, 
 samanupassituṃ: = to consider = să considerăm = betrachten:
@@ -595,7 +595,7 @@ Bhante. = Venerable Sir.” = Venerabile.” = Ehrwürdiger.”
 1 este 2 3 5 4 6 este 8 7 9 10 11 13
 1 gehört 2 3 5 4 6 ist 7 8 9 10 11 13
 
-Taṃ = that = aceasta = das
+Taṃ = that = aceasta = das ;^ taṃ kiṃ maññatha = "what do you think of that?": taṃ only opens the question = „ce credeți despre aceasta?”: taṃ doar deschide întrebarea = „was meint ihr dazu?“: taṃ leitet nur die Frage ein
 kiṃ = “What = “Ce = “Was
 maññatha = do you think, = credeți, = meint ihr,
 bhikkhave, = monks? = călugărilor? = ihr Mönche?
@@ -616,7 +616,7 @@ pan- = “Now, = “Iar = nun ; (discourse particle)
 -āniccaṃ, = impermanent = impermanent = unbeständig
 dukkhaṃ = suffering  = suferință = leidvoll 
 vā = or = sau = oder
-taṃ = that = acel lucru = das
+taṃ = that = acel lucru = das ;^ yaṃ … taṃ = "what … that": taṃ takes up the yaṃ at the start: "what is impermanent, is that suffering or happiness?" = „ceea ce … aceea”: taṃ reia pe yaṃ de la început: „ceea ce este impermanent, este aceea suferință sau fericire?” = „was … das“: taṃ nimmt das yaṃ vom Anfang wieder auf: „was unbeständig ist, ist das leidvoll oder angenehm?“
 sukhaṃ = happiness? = fericire? = angenehm?
 vā’- = or = sau = oder
 -ti. =” =” =” ; (iti) = quotation marker = marcator al citatului = Zitatpartikel
@@ -632,7 +632,7 @@ pan- = “Now, = “Iar = nun
 dukkhaṃ = suffering = suferință = leidvoll
 vipariṇāma- = of changing = schimbării = von veränderlicher 
 --dhammaṃ = of the nature = supus = Natur
-kallaṃ = correct = corect = richtig, ; suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
+kallaṃ = correct = corect = richtig, ;^ suitable, proper, appropriate = potrivit, adecvat = passend, angemessen
 nu = indeed = oare = etwa? ;  (interrogative particle)
 taṃ = that = acel lucru = das, 
 samanupassituṃ: = to consider = să considerăm = betrachten:
