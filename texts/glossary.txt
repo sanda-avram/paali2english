@@ -1,0 +1,32 @@
+# Shared notes: words that come back often, in every text.
+#
+# Each line: the forms of the word, separated by commas, then ";^" and the note.
+# The forms ignore capital letters, hyphens, quotes and punctuation:
+# "pana, pan" also finds "Pana,", "pan-" and "-pana".
+# The note has the same format as in the texts: one part for all languages,
+# one part per language (in the order of the "languages" line), or one more
+# part first for all languages. A word's own ";^" note in a text wins.
+#
+# A note on a grey word (one that no number line uses) is shown every time;
+# on a translated word, only the first time it comes up in a text.
+
+languages = English = Română = Deutsch
+
+# Particles, often left untranslated (grey)
+
+kho ;^ emphatic particle: "indeed", "truly"; often left untranslated = particulă de întărire: „într-adevăr”; adesea netradusă = Betonungspartikel: „ja, wirklich“; oft unübersetzt
+pana, pan ;^ "but, now": joins what follows to what came before = „iar, însă”: leagă ce urmează de ce s-a spus = „aber, nun“: knüpft an das Vorherige an
+iti, ti ;^ iti = marks the end of a quotation or a thought = marchează sfârșitul unui citat sau al unui gând = schließt ein Zitat oder einen Gedanken ab
+vā ;^ "or"; in Pāḷi it follows every item of a list (A vā B vā), so the translation needs only one "or" = „sau”; în pāli urmează fiecărui element al unei enumerări (A vā B vā), de aceea traducerea are nevoie de un singur „sau” = „oder“; im Pāḷi steht es nach jedem Glied einer Aufzählung (A vā B vā), daher genügt in der Übersetzung ein „oder“
+pi, api, p ;^ pi (api) = "also, even"; often it only adds emphasis = „și, chiar”; adesea doar întărește = „auch, sogar“; oft nur zur Betonung
+ca, cā ;^ "and"; it stands after the word it joins («A B ca» is  "A and B") = „și”; stă după cuvântul pe care îl leagă («A B ca» este „A și B”) = „und“; steht nach dem Wort, das es anschließt («A B ca» ist „A und B“)
+taṃ, tam ;^ "that": points back to something already named; often the translation needs no word of its own for it = „acela, aceea”: trimite la ceva deja numit; adesea traducerea nu are nevoie de un cuvânt separat pentru el = „das“: weist auf etwas schon Genanntes zurück; oft braucht die Übersetzung dafür kein eigenes Wort
+etaṃ, etad ;^ "this"; often already clear from the sentence, so not translated on its own = „acesta, aceasta”; adesea reiese deja din propoziție, de aceea nu se traduce separat = „dies“; oft schon aus dem Satz klar und daher nicht eigens übersetzt
+tiha ;^ iti + ha = "so, thus": links to what was just said = „așadar”: leagă de ce tocmai s-a spus = „also“: knüpft an das eben Gesagte an
+
+# Key terms
+
+anattā, anatta ;^ an + attā = not-self: not a lasting self of its own = non-sine: nu un sine durabil, de sine stătător = Nicht-Selbst: kein dauerhaftes, eigenständiges Selbst
+saññā, saññaṃ, saññāya ;^ usually translated as "perception", but the meaning is actually "recognition" = de obicei tradusă prin „percepție”, dar sensul este de fapt „recunoaștere” = meist mit „Wahrnehmung“ übersetzt, bedeutet aber eigentlich „Wiedererkennen“
+dukkha, dukkhā, dukkhaṃ, dukkho ;^ here translated as "suffering"; often also as "unsatisfactory" (dukkha: "unsatisfactoriness"): what cannot truly satisfy = aici tradus prin „suferință”; adesea și prin „nesatisfăcător” (dukkha: „nesatisfacție”): ceea ce nu poate mulțumi cu adevărat = hier mit „leidvoll, Leiden“ übersetzt; oft auch mit „unbefriedigend“ (dukkha: „Unzulänglichkeit“): was nicht wirklich zufriedenstellen kann
+sukha, sukhā, sukhaṃ, sukho ;^ here translated as "happiness"; often also as "satisfactory": what brings ease and well-being = aici tradus prin „fericire”; adesea și prin „satisfăcător”: ceea ce aduce liniște și bine = hier mit „angenehm, Glück“ übersetzt; oft auch mit „befriedigend“: was Wohlbehagen bringt
