@@ -825,7 +825,7 @@ function createInstance(entries, translationParts, instanceIndex) {
 
             if (entry.noteShown) {
                 shownNotes.add(entry.note.key);
-                addNote(span, entry.note, null);
+                addNote(span, entry.note);
             }
 
             paaliLine.appendChild(span);
@@ -893,17 +893,6 @@ function createInstance(entries, translationParts, instanceIndex) {
                 span.textContent = part.text;
 
                 addHoverEvents(span);
-
-                /*
-                 * A translated word shows the note in its
-                 * own language only (and the note for all).
-                 */
-                const entry = entries.find(item => item.id === part.id);
-
-                if (entry && entry.noteShown &&
-                    (entry.note.general || entry.note.languages[languageIndex])) {
-                    addNote(span, entry.note, languageIndex);
-                }
 
                 translationLine.appendChild(span);
 
@@ -1048,26 +1037,22 @@ function addHoverEvents(span) {
  * on keyboard focus, or on a tap (phones). A tap or a
  * click keeps it open until the reader taps elsewhere.
  *
- * On a Pāḷi word (languageIndex null) the box shows the
- * note for every language that is ticked; on a translated
- * word, only the note in that word's language.
+ * Only Pāḷi words have notes; the box shows the note for
+ * every language that is ticked.
  */
 let noteBox = null;
 let noteOwner = null;
 let notePinned = false;
 
 
-function addNote(span, note, languageIndex) {
+function addNote(span, note) {
 
-    span.classList.add(languageIndex === null ? "has-note" : "has-note-quiet");
-
-    if (languageIndex === null) {
-        span.tabIndex = 0;
-    }
+    span.classList.add("has-note");
+    span.tabIndex = 0;
 
     span.addEventListener("mouseenter", () => {
         if (!notePinned) {
-            showNote(span, note, languageIndex);
+            showNote(span, note);
         }
     });
 
@@ -1077,7 +1062,7 @@ function addNote(span, note, languageIndex) {
         }
     });
 
-    span.addEventListener("focus", () => showNote(span, note, languageIndex));
+    span.addEventListener("focus", () => showNote(span, note));
 
     span.addEventListener("blur", () => {
         if (!notePinned) {
@@ -1094,7 +1079,7 @@ function addNote(span, note, languageIndex) {
             return;
         }
 
-        showNote(span, note, languageIndex);
+        showNote(span, note);
         notePinned = true;
     });
 }
@@ -1106,7 +1091,7 @@ function languageShown(languageIndex) {
 }
 
 
-function showNote(span, note, languageIndex) {
+function showNote(span, note) {
 
     const items = [];
 
@@ -1114,23 +1099,16 @@ function showNote(span, note, languageIndex) {
         items.push({ label: null, text: note.general });
     }
 
-    if (languageIndex === null) {
+    const shown = note.languages
+        .map((text, k) => ({ text: text, k: k }))
+        .filter(item => item.text && languageShown(item.k));
 
-        const shown = note.languages
-            .map((text, k) => ({ text: text, k: k }))
-            .filter(item => item.text && languageShown(item.k));
-
-        shown.forEach(item => {
-            items.push({
-                label: shown.length > 1 ? textLanguages[item.k] : null,
-                text: item.text
-            });
+    shown.forEach(item => {
+        items.push({
+            label: shown.length > 1 ? textLanguages[item.k] : null,
+            text: item.text
         });
-
-    } else if (note.languages[languageIndex]) {
-
-        items.push({ label: null, text: note.languages[languageIndex] });
-    }
+    });
 
     if (items.length === 0) {
         hideNote();
@@ -1170,7 +1148,9 @@ function showNote(span, note, languageIndex) {
 
 
     /*
-     * Under the word, kept inside the window.
+     * Above the word, so the translations under it stay
+     * visible; under it only if there is no room above.
+     * Kept inside the window.
      */
     noteBox.style.display = "block";
     noteBox.style.left = "0px";
@@ -1185,7 +1165,12 @@ function showNote(span, note, languageIndex) {
     );
 
     noteBox.style.left = (left + window.scrollX) + "px";
-    noteBox.style.top = (rect.bottom + window.scrollY + 6) + "px";
+    const height = noteBox.offsetHeight;
+    const top = rect.top - height - 6 >= 0
+        ? rect.top - height - 6
+        : rect.bottom + 6;
+
+    noteBox.style.top = (top + window.scrollY) + "px";
 
     noteOwner = span;
     notePinned = false;
