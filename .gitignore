@@ -7,3 +7,6 @@
 
 # Claude Code local settings
 .claude/
+
+# Local notes and handouts for Claude (not published)
+_technicalLocalClaude/

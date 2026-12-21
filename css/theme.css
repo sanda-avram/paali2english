@@ -1,0 +1,133 @@
+/* Shared colours (same as Pāḷi Terms). Light is the default. */
+:root {
+    color-scheme: light;
+    --bg: #faf7f2;
+    --surface: #ffffff;
+    --surface-warm: #fffdf3;
+    --text: #2b2622;
+    --muted: #6f665e;
+    --border: #e6dfd5;
+    --accent: #a4561c;
+    --accent-soft: #f6e8db;
+    --on-accent: #ffffff;
+    --chip: #efe9e1;
+    --highlight: #fff2a8;
+    --highlight-text: inherit;
+    --danger: #a00000;
+    --shadow: 0 1px 2px rgba(60, 40, 20, 0.06), 0 2px 8px rgba(60, 40, 20, 0.05);
+}
+
+/* Dark colours: when the switch says dark, or (before the script runs)
+   when the computer is in dark mode and no choice was made. */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #1c1a18;
+        --surface: #26231f;
+        --surface-warm: #2c2722;
+        --text: #ece6de;
+        --muted: #a79d92;
+        --border: #3a352f;
+        --accent: #e39a5c;
+        --accent-soft: #3b2c20;
+        --on-accent: #1c1a18;
+        --chip: #332e29;
+        --highlight: #5c4a1c;
+        --highlight-text: #fff3c4;
+        --danger: #ff8a80;
+        --shadow: none;
+    }
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #1c1a18;
+    --surface: #26231f;
+    --surface-warm: #2c2722;
+    --text: #ece6de;
+    --muted: #a79d92;
+    --border: #3a352f;
+    --accent: #e39a5c;
+    --accent-soft: #3b2c20;
+    --on-accent: #1c1a18;
+    --chip: #332e29;
+    --highlight: #5c4a1c;
+    --highlight-text: #fff3c4;
+    --danger: #ff8a80;
+    --shadow: none;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+a { color: var(--accent); }
+
+/* ---------- Light / dark switch ---------- */
+
+.theme-toggle {
+    margin-left: 20px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    line-height: 0;
+}
+
+.theme-track {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 58px;
+    height: 30px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: var(--chip);
+    border: 1px solid var(--border);
+    transition: background 0.25s;
+}
+
+.theme-track svg {
+    width: 15px;
+    height: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.icon-sun { fill: #e0a030; stroke: #e0a030; stroke-width: 2; }
+.icon-moon { fill: #8a8fb8; }
+
+.theme-knob {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--surface);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease;
+}
+
+/* The knob sits behind the icon of the active mode: sun = light, moon = dark. */
+.theme-toggle[aria-pressed="false"] .theme-knob { transform: translateX(0); }
+.theme-toggle[aria-pressed="true"] .theme-knob { transform: translateX(28px); }
+
+.theme-toggle[aria-pressed="true"] .icon-moon { fill: #f2d98c; }
+
+.theme-toggle-corner {
+    position: fixed;
+    top: 12px;
+    right: 16px;
+    z-index: 20;
+}
+
+.theme-toggle-corner .theme-toggle { margin-left: 0; }
+
+.theme-toggle:hover .theme-track { border-color: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-knob, .theme-track { transition: none; }
+}
