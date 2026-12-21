@@ -38,7 +38,7 @@ Katame = Which = Care = Welche
 dve? = two? = două? =  zwei?
 Yo = That which = Ceea ce = Was
 cā- = and = și = und
--’yaṃ = this = acesta = dies ; ayaṃ
+-’yaṃ = this = acesta = dies ; ayaṃ ;^ ayaṃ = "this": yo ca ayaṃ is "and this one, which …"; ayaṃ points to what yo describes, so the translation needs only "that which" = „acesta”: yo ca ayaṃ înseamnă „și acesta, care …”; ayaṃ arată spre ceea ce descrie yo, de aceea traducerea are nevoie doar de „ceea ce” = „dies(er)“: yo ca ayaṃ heißt „und dieser, der …“; ayaṃ zeigt auf das, was yo beschreibt, daher genügt in der Übersetzung „was“
 kāmesu = in sensual pleasures, = prin plăcerile senzuale, = durch sinnliche Genüsse,
 kāma-sukhallik- = of sensual happiness = fericirii senzuale = nach sinnlichem Glück ; of indulgence = pentru satisfacerea  = nach 
 -ānuyogo = the pursuit = căutarea = das Streben  
@@ -57,7 +57,7 @@ das 1 2 3 4 und 5 ist.
 
 yo = that which = ceea ce = was
 cā- = And = Și = Und
--’yaṃ = this = acesta = dies ; ayaṃ
+-’yaṃ = this = acesta = dies ; ayaṃ ;^ ayaṃ = "this": yo ca ayaṃ is "and this one, which …"; ayaṃ points to what yo describes, so the translation needs only "that which" = „acesta”: yo ca ayaṃ înseamnă „și acesta, care …”; ayaṃ arată spre ceea ce descrie yo, de aceea traducerea are nevoie doar de „ceea ce” = „dies(er)“: yo ca ayaṃ heißt „und dieser, der …“; ayaṃ zeigt auf das, was yo beschreibt, daher genügt in der Übersetzung „was“
 attakilamath- = self-mortification, = auto-chinuire, = Selbstkasteiung,
 -ānuyogo = the pursuit of = dedicarea pentru = das Streben nach 
 dukkho = painful, = dureroasă, = schmerzhaft,
@@ -301,7 +301,7 @@ ariya-saccaṃ: = the Noble Truth = Adevărul Nobil = die Edle Wahrheit
 3 1 4 este 7 despre 6 5
 1 3 4 ist 7 vom 6 5
 
-yo = that  = ceea ce = das, was 
+yo = that  = ceea ce = das, was ;^ "which": relative pronoun; it starts the description of the truth: "(namely) that which is the fading away …"; the translation says "It is" instead = „care”: pronume relativ; începe descrierea adevărului: „(anume) ceea ce este dispariția …”; traducerea spune în schimb „Este” = „welches“: Relativpronomen; es leitet die Beschreibung der Wahrheit ein: „(nämlich) das, was das Verblassen … ist“; die Übersetzung sagt stattdessen „Es ist“
 tassā = of that = a acelei = dieses 
 yeva = same = chiar = eben 
 taṇhāya = craving, = dorințe avide/însetări, = Begehrens, 

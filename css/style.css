@@ -163,10 +163,6 @@ h1 {
     border-radius: 3px;
 }
 
-.has-note-quiet {
-    cursor: help;
-}
-
 .note-box {
     display: none;
     position: absolute;

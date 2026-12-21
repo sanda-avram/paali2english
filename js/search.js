@@ -353,6 +353,26 @@ function createTextEntry(text) {
     }
 
 
+    /*
+     * Date of the last revision: the newest date of
+     * any of its translations (dates are YYYY-MM-DD).
+     */
+    const dates = textTranslations(text)
+        .map(item => item.date)
+        .filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date || ""))
+        .sort();
+
+    if (dates.length > 0) {
+
+        const revised = document.createElement("span");
+
+        revised.className = "revision-date";
+        revised.textContent = "last revised " + dates[dates.length - 1];
+
+        information.appendChild(revised);
+    }
+
+
     article.appendChild(information);
 
 

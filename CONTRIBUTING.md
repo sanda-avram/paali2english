@@ -171,7 +171,7 @@ Migadāye. = in the Deer Park = în Parcul Cerbilor
   ```text
   anattā, = is not-self. = nu este sine. = ist nicht Selbst. ;^ an + attā = not-self = non-sine = Nicht-Selbst
   ```
-  Hovering the Pāḷi word shows the notes of every ticked language; hovering a translated word shows only that language's note.
+  Hovering the Pāḷi word opens a box above it with the notes of every ticked language. Translations have no notes of their own.
 - **Headings:** write one heading line per language:
   ```text
   [ 1. Rūpa - Form ]
@@ -217,7 +217,7 @@ iti, ti ;^ iti = marks the end of a quotation = marchează sfârșitul unui cita
 - Before `;^`: the forms of the word, separated by commas. Capital letters, hyphens, quotes and punctuation are ignored, so `pana, pan` also finds `Pana,`, `pan-` and `-pana`.
 - After `;^`: the note, as in the texts. The `languages` line gives the order of the languages; a text shows the notes in the languages it has.
 - A word's own `;^` note in a text wins over the glossary.
-- A line with several Pāḷi words gets the note of the whole line or, if there is none, of its first word: `saññā ca h’idaṃ` gets the note for *saññā*.
+- A line with several Pāḷi words gets the note of the whole line or, if there is none, of its first word: `saññā ca h’idaṃ` gets the note for *saññā*. When the first word alone would mislead, give the whole line its own form, like `ca pana`.
 
 **When a note is shown.** On a grey word, every time: these are the words readers wonder about. On a translated word, only the first time the same note comes up in a text, so a repeated passage is not full of underlines.
 
