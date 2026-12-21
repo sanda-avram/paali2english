@@ -105,19 +105,32 @@ h1 {
     border-radius: 3px;
 }
 
-.back-link {
-    display: block;
-    position: relative;
-    right: 25px;
-
-    color: var(--muted);
-    text-decoration: none;
+/*
+ * Top row: back link, About and the light/dark switch
+ * (theme.js puts the switch into .site-nav), on one line,
+ * vertically centred, at the right.
+ */
+.site-nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 10px;
     font-size: 0.95rem;
-    text-align: right;
 }
 
-.back-link:hover {
-    text-decoration: underline;
+.site-nav a {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: var(--accent);
+}
+
+.site-nav .theme-toggle {
+    margin-left: 4px;
 }
 
 /*
