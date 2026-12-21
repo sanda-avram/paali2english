@@ -1,7 +1,7 @@
 body {
     margin: 0;
-    background: #f7f7f5;
-    color: #292929;
+    background: var(--bg);
+    color: var(--text);
     font-family: Arial, sans-serif;
 }
 
@@ -31,7 +31,7 @@ body {
 .site-tradition {
     margin: 8px 0 0;
     font-size: 0.9rem;
-    color: #666;
+    color: var(--muted);
 }
 
 
@@ -65,10 +65,11 @@ main {
     width: 100%;
     padding: 12px 15px;
 
-    border: 1px solid #ccc;
+    border: 1px solid var(--border);
     border-radius: 5px;
 
-    background: white;
+    background: var(--surface);
+    color: var(--text);
 
     font-size: 1rem;
 }
@@ -89,7 +90,7 @@ main {
     font-size: 1.6rem;
     font-weight: normal;
 
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid var(--border);
     padding-bottom: 8px;
 }
 
@@ -99,12 +100,12 @@ main {
  */
 
 .text-entry {
-    background: white;
+    background: var(--surface);
 
     margin-bottom: 12px;
     padding: 20px;
 
-    border: 1px solid #ddd;
+    border: 1px solid var(--border);
     border-radius: 5px;
 }
 
@@ -118,7 +119,7 @@ main {
 
 .subtitle {
     margin: 5px 0 12px;
-    color: #666;
+    color: var(--muted);
     font-style: italic;
 }
 
@@ -132,14 +133,14 @@ main {
 }
 
 .text-information span {
-    color: #555;
+    color: var(--muted);
 }
 
 .translation-information {
     margin: 8px 0 15px;
 
     font-size: 0.85rem;
-    color: #777;
+    color: var(--muted);
 }
 
 
@@ -150,16 +151,17 @@ main {
 .open-text {
     padding: 7px 14px;
 
-    border: 1px solid #999;
+    border: 1px solid var(--muted);
     border-radius: 4px;
 
-    background: white;
+    background: var(--surface);
+    color: var(--text);
 
     cursor: pointer;
 }
 
 .open-text:hover {
-    background: #eee;
+    background: var(--chip);
 }
 
 
@@ -181,8 +183,8 @@ main {
 
     padding: 25px;
 
-    background: white;
-    border: 1px solid #ddd;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 5px;
 
     font-family: Georgia, serif;
@@ -195,14 +197,14 @@ main {
  */
 
 .loading {
-    color: #777;
+    color: var(--muted);
 }
 
 .no-results {
-    color: #777;
+    color: var(--muted);
     font-style: italic;
 }
 
 .error {
-    color: #a00000;
+    color: var(--danger);
 }
