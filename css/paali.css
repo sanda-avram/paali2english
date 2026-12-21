@@ -208,3 +208,65 @@ main {
 .error {
     color: var(--danger);
 }
+
+/* ---------- Navigation (Texts · About, then the light/dark switch) ---------- */
+
+.site-nav {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 0.95rem;
+}
+
+.site-nav a {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: var(--accent);
+}
+
+.site-nav .theme-toggle {
+    margin-left: 4px;
+}
+
+.brand {
+    color: var(--text);
+    text-decoration: none;
+}
+
+/* ---------- About page ---------- */
+
+.prose {
+    line-height: 1.6;
+}
+
+.prose > * {
+    max-width: 760px;
+}
+
+.prose h2,
+.prose h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.prose h3 {
+    margin-top: 1.8em;
+    font-size: 1.3rem;
+}
+
+.prose li {
+    margin-bottom: 0.6em;
+}
+
+.prose code {
+    padding: 1px 5px;
+    border-radius: 3px;
+    background: var(--chip);
+}

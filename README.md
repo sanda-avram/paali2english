@@ -2,6 +2,8 @@
 
 Read, chant, and understand Pāḷi at the same time.
 
+**Website: [sanda-avram.github.io/paali2english](https://sanda-avram.github.io/paali2english/)**
+
 Pāḷi2English shows Theravāda Buddhist texts (suttas and chanting texts) in Pāḷi, with an English translation directly underneath. The two are linked word by word: **hover over a Pāḷi word and its English translation lights up**, and the other way round.
 
 ![Example: the opening of the Anattalakkhaṇa Sutta. Hovering “Bhagavā” highlights “the Blessed One”.](docs/images/example-output.png)
